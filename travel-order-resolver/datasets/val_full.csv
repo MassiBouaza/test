@@ -1,0 +1,1501 @@
+sentence_id,sentence,origin,destination,is_valid,noise_type
+007847,"je cherche un billet pour le havre depuis saint-nabord",Saint-Nabord,Le Havre,1,no_caps
+003680,"Je recherche un train de Rochy-Condé à Viroflay Rive Droite",Rochy-Condé,Viroflay Rive Droite,1,none
+003094,"Train en direction de Ay au départ de Montescourt-Lizerolles",Montescourt-Lizerolles,Ay,1,none
+006162,"Quelle gare a Ranguin pour aller a Dettwiller",Ranguin,Dettwiller,1,no_accents
+009709,"Billet pour Le Bosquet",,,0,typos
+007694,"De Annappes juzqu'à Antibes",Annappes,Antibes,1,typos
+008822,"je suis perdu aidez-moi",,,0,no_caps
+000874,"Je veux prendre le train de Boulazac à Lizy-sur-Ourcq",Boulazac,Lizy-sur-Ourcq,1,none
+002348,"Combien de trains par jour de Saint-Malo à Crécy-la-Chapelle",Saint-Malo,Crécy-la-Chapelle,1,none
+004703,"Planifier mon trajet de Gandrange à Messein",Gandrange,Messein,1,none
+007451,"je pars en vacancrs a courtalain depuis mont de terre",Mont de Terre,Courtalain,1,all
+008457,"Contrôle",,,0,none
+009081,"Billet pour Nortkerque",,,0,no_accents
+001585,"Alternatives pour aller à Daours depuis La Chapelle Aulnay",La Chapelle Aulnay,Daours,1,none
+005427,"Distance Saint-Lothain Logelbach en train",Saint-Lothain,Logelbach,1,none
+008236,"comment va le monde",,,0,all
+003163,"Combien de trains par jour de Vigeois à Franconville",Vigeois,Franconville,1,none
+003990,"Depuis Aimargues vers Magneux",Aimargues,Magneux,1,none
+008067,"discussion",,,0,no_caps
+001198,"Prix du train de Mauves-sur-Loire à Croix L'Allumette",Mauves-sur-Loire,Croix L'Allumette,1,none
+003288,"Intercités de Peyrilhac à Voutré",Peyrilhac,Voutré,1,none
+007574,"Quelle est la meilleure option pour aller a Thiviers depuis Valencay",Valençay,Thiviers,1,no_accents
+008869,"Remboursement",,,0,none
+005587,"Disponibilité des trains pour Auffay depuis Pont-à-Mousson",Pont-à-Mousson,Auffay,1,none
+000377,"J'organise un déplacement à Marssac-sur-Tarn depuis Villefranche-sur-Cher",Villefranche-sur-Cher,Marssac-sur-Tarn,1,none
+008276,"Très bien",,,0,none
+005425,"Je veux voyager confortablement de Maurois à Issou",Maurois,Issou,1,none
+006271,"Je cherche un moyen d'aller à Vielmur-sur-Agout depuis Nîmes",Nîmes,Vielmur-sur-Agout,1,typos
+002216,"Je cherche comment me rendre de Bellevue à Limoges Bénédictins",Bellevue,Limoges Bénédictins,1,none
+004534,"Départ prévu de Houdan pour Dommartin",Houdan,Dommartin,1,none
+008767,"Réçlamation",,,0,typos
+008864,"il fait beau aujourd'hui",,,0,no_caps
+006499,"Je pars de Alleyras a Chateauneuf ce soir",Alleyras,Châteauneuf,1,no_accents
+002527,"Mon trajet de Échirolles à Saint-Malo",Échirolles,Saint-Malo,1,none
+000323,"Quel est le meilleur moyen d'aller de Heiligenberg à Morre",Heiligenberg,Morre,1,none
+001101,"Je veux un billet de Hatrize pour Saint-Béron",Hatrize,Saint-Béron,1,none
+005651,"je voyage de bidarray pont noblia à crouy-sur-ourcq",Bidarray Pont Noblia,Crouy-sur-Ourcq,1,no_caps
+007184,"arriver a ponyoise en partant de albens",Albens,Pontoise,1,all
+002360,"Préparer mon départ de Lézignan-Corbières pour Bugeat",Lézignan-Corbières,Bugeat,1,none
+007940,"Quel train prendre de Rezé Pont Rousseau à Lumés",Rezé Pont Rousseau,Lumes,1,typos
+004426,"Je veux aller de Trégonneau à Thiers",Trégonneau,Thiers,1,none
+000856,"Y a-t-il des trains de Vorey à Vis à Marles",Vorey,Vis à Marles,1,none
+009451,"Je pars à Seclin",,,0,none
+003517,"Puis-je aller à Cosne-Cours-sur-Loire depuis Port-de-Bouc",Port-de-Bouc,Cosne-Cours-sur-Loire,1,none
+004110,"Train le plus rapide pour Sablé-sur-Sarthe depuis Le Perray-en-Yvelines",Le Perray-en-Yvelines,Sablé-sur-Sarthe,1,none
+008829,"racontez-moi une histoire",,,0,no_caps
+003649,"Train le moins cher pour Santes depuis Lentilly",Lentilly,Santes,1,none
+001049,"Comment partir de Andelot-en-Montagne à La Baule-Escoublac",Andelot-en-Montagne,La Baule-Escoublac,1,none
+003223,"Je pars en vacances à Pont-à-Mousson depuis Pérenchies",Pérenchies,Pont-à-Mousson,1,none
+009666,"billet pour soissons",,,0,no_caps
+002387,"Intercités de Retournac à Saint-Vincent le Château",Retournac,Saint-Vincent le Château,1,none
+005096,"Itinéraire Loreux La Bastide",Loreux,La Bastide,1,none
+003378,"Options de voyage pour Porte de Clichy depuis Châteauneuf",Châteauneuf,Porte de Clichy,1,none
+003202,"Meilleur train pour Le Creusot - Montceau-les-Mines - Montchanin depuis Montfort-sur-Meu",Montfort-sur-Meu,Le Creusot - Montceau-les-Mines - Montchanin,1,none
+002033,"Réserver un train pour Provenchères-sur-Fave depuis Livron-sur-Drôme",Livron-sur-Drôme,Provenchères-sur-Fave,1,none
+009484,"traïn pour bievres",,,0,all
+007692,"Mon déplacement de Monthermé à Montpellier Sud de France",Monthermé,Montpellier Sud de France,1,typos
+006790,"à quelle heure part le train pour champigneulles depuis jouy-en-josas",Jouy-en-Josas,Champigneulles,1,no_caps
+007945,"Plus cpurt chemin pour Septèmes-les-Vallons depuis Duppigheim",Duppigheim,Septèmes-les-Vallons,1,typos
+007452,"comment aller de mulhouse zu rhein tram-train a lathus-saint-remy",Mulhouse Zu Rhein Tram-Train,Lathus-Saint-Rémy,1,all
+000354,"TER de Fouilloy à Milhaud",Fouilloy,Milhaud,1,none
+002747,"Départ de Questembert arrivée à L'Herbergement",Questembert,L'Herbergement,1,none
+002488,"Intercités de Cuers à Reignier-Ésery",Cuers,Reignier-Ésery,1,none
+009468,"Je pars a Volvic",,,0,no_accents
+006170,"Je pars en vacances a Haguenau depuis Les Tines",Les Tines,Haguenau,1,no_accents
+008984,"Train",,,0,no_accents
+002776,"Je dois aller de La Possonnière à Saint-Georges-de-Commiers",La Possonnière,Saint-Georges-de-Commiers,1,none
+007305,"Quèl est le meilleur moyen d'aller à Anchamps depuis Saint-Gaudens",Saint-Gaudens,Anchamps,1,typos
+000041,"Quelle est la meilleure option pour aller de Metzeral à Teillé",Metzeral,Teillé,1,none
+002770,"Existe-t-il des trains de Limoux à Le Puy-en-Velay",Limoux,Le Puy-en-Velay,1,none
+004434,"Train de l'après-midi de Avenue Henri Martin à La Basse Indre",Avenue Henri Martin,La Basse Indre,1,none
+008097,"rien a faire",,,0,all
+002791,"Un billet de Vitré pour Chasseradès s'il vous plaît",Vitré,Chasseradès,1,none
+008542,"Information SNCF",,,0,no_accents
+003970,"Voyage en train pour Les Essarts-le-Roi depuis Cherbourg-en-Cotentin",Cherbourg-en-Cotentin,Les Essarts-le-Roi,1,none
+006401,"Un billet de Monistrol-d'Allier a Tourville-la-Riviere s'il vous plait",Monistrol-d'Allier,Tourville-la-Rivière,1,no_accents
+005740,"j'organise un deplacement de bruz a seyssel",Bruz,Seyssel,1,all
+004225,"Comment me rendre de Voves à Bauvin",Voves,Bauvin,1,none
+002864,"Je vais travailler à Le Tréport en partant de Beslé",Beslé,Le Tréport,1,none
+009016,"Comment aller à Luxé",,,0,typos
+004044,"Partir de Ondres en direction de Le Blanc-Mesnil",Ondres,Le Blanc-Mesnil,1,none
+008380,"Comment fonctionnez-vous",,,0,no_accents
+008512,"parfait",,,0,no_caps
+005123,"Arriver à Montbrison au départ de Crécy-la-Chapelle",Crécy-la-Chapelle,Montbrison,1,none
+004205,"Préparer mon départ de Les Houches pour Itxassou",Les Houches,Itxassou,1,none
+003635,"Je dois aller de Coucy-lès-Eppes à Castelnaudary",Coucy-lès-Eppes,Castelnaudary,1,none
+007872,"Train le plus rapide de Ablon-sur-Seine a Langogne",Ablon-sur-Seine,Langogne,1,no_accents
+008210,"Il fait beau aujourd'hui",,,0,no_accents
+008208,"Ou que ce soit",,,0,no_accents
+000998,"J'organise un déplacement de Paris à Bougival",Paris,Bougival,1,none
+002292,"Y a-t-il des trains pour Amilly Ouerray depuis Saint-Victor",Saint-Victor,Amilly Ouerray,1,none
+006015,"combien coûte un billet de brunémont à la trinité victor",Brunémont,La Trinité Victor,1,no_caps
+009623,"Train pour L'Herbergement",,,0,none
+008915,"J'aime les voyages",,,0,no_accents
+000097,"Réserver un billet de Bohain-en-Vermandois à Tarbes",Bohain-en-Vermandois,Tarbes,1,none
+002755,"Je dois me rendre à Oderen depuis Lamballe demain",Lamballe,Oderen,1,none
+003809,"Gare de départ à Guillerval pour Bréval",Guillerval,Bréval,1,none
+000550,"Depuis Pont de Rungis vers Ourscamp",Pont de Rungis,Ourscamp,1,none
+002319,"De Paris en allant vers Varetz",Paris,Varetz,1,none
+004957,"Je voudrais un billet pour Rumilly depuis Nointel",Nointel,Rumilly,1,none
+000025,"Prix du train de Saint-Jory à Is-sur-Tille",Saint-Jory,Is-sur-Tille,1,none
+009973,"Je cherche Rilly-la-Montagne",,,0,no_accents
+003555,"Je vais de Malling à Saint-Victor",Malling,Saint-Victor,1,none
+007550,"Trajet optimal ppur Martres-Tolosane depuis Renescure",Renescure,Martres-Tolosane,1,typos
+000465,"J'aimerais aller de Rives à Nice Pont Michel",Rives,Nice Pont Michel,1,none
+004411,"Je souhaite prendre le train de Frontenex à Nouzonville",Frontenex,Nouzonville,1,none
+004308,"Pour voyager à Culmont je pars de Cluses",Cluses,Culmont,1,none
+004513,"Trajet ferroviaire Saint-Pierre-en-Faucigny Morcenx",Saint-Pierre-en-Faucigny,Morcenx,1,none
+006710,"Il faut que j'arrive à Massy Europe depuis Balbigny",Balbigny,Massy Europe,1,typos
+009899,"Train pour Apach",,,0,none
+001611,"Gare de départ à Dourges pour Marsac",Dourges,Marsac,1,none
+001371,"Mon trajet vers La Douzillère depuis Vaucelles",Vaucelles,La Douzillère,1,none
+001620,"À quelle heure part le train de Bigny à La Borne Blanche",Bigny,La Borne Blanche,1,none
+000243,"Je cherche comment me rendre à Saint-Pierre-la-Cour depuis Narbonne",Narbonne,Saint-Pierre-la-Cour,1,none
+009597,"Train poùr Arches",,,0,typos
+006469,"Partîr de Cambrai pour aller à Jaunay-Clan",Cambrai,Jaunay-Clan,1,typos
+003650,"Je me rends à Messac depuis Thourotte",Thourotte,Messac,1,none
+002956,"Comment rejoindre Machecoul en partant de Viviez",Viviez,Machecoul,1,none
+007765,"De Dingé vers Miilas",Dingé,Millas,1,typos
+007887,"Je dois me rendre à Chasse-sur-Rhône depuis Portet demain",Portet,Chasse-sur-Rhône,1,typos
+002874,"Aller à Nanterre La Folie depuis Saint-Lothain en train",Saint-Lothain,Nanterre La Folie,1,none
+008403,"d'accord",,,0,no_caps
+005912,"trajet optimal de montgeroult à villepreux",Montgeroult,Villepreux,1,no_caps
+004228,"Des trains circulent-ils entre Hagondange et Laigneville",Hagondange,Laigneville,1,none
+005111,"À quelle heure part le train pour Nogent-le-Rotrou depuis Aigueperse",Aigueperse,Nogent-le-Rotrou,1,none
+006388,"Gare de depart a Chelles pour Bievres",Chelles,Bièvres,1,no_accents
+005085,"Aller de Le Cendre à La Borne Blanche en train",Le Cendre,La Borne Blanche,1,none
+006642,"Itinéraire le plus rapide ppur Dunkerque depuis Dieppe",Dieppe,Dunkerque,1,typos
+002686,"Un billet de Saint-Pierre-sur-Dives pour Boulogne-sur-Mer s'il vous plaît",Saint-Pierre-sur-Dives,Boulogne-sur-Mer,1,none
+009216,"Je pars à Joinville",,,0,typos
+007702,"comment puis-je aller de bénesse-maremne à banassac",Bénesse-Maremne,Banassac,1,no_caps
+009297,"Comment aller a Loos-en-Gohelle",,,0,no_accents
+001922,"Itinéraire Entraigues-sur-la-Sorgue Aubazines",Entraigues-sur-la-Sorgue,Aubazines,1,none
+001077,"Je veux un billet de Amilly Ouerray pour Irigny Yvours",Amilly Ouerray,Irigny Yvours,1,none
+000310,"Je pars de Rocamadour à Lamanon ce soir",Rocamadour,Lamanon,1,none
+006328,"options de voyage de murat à lieusaint",Murat,Lieusaint,1,no_caps
+003388,"Je planifie un voyage à Massy depuis Die",Die,Massy,1,none
+004672,"Je cherche un billet pour Massy Europe depuis Sains-du-Nord",Sains-du-Nord,Massy Europe,1,none
+002649,"Options de voyage pour Sainte-Cécile-d'Andorge depuis La Gouesnière",La Gouesnière,Sainte-Cécile-d'Andorge,1,none
+005732,"premier train pour dieulouard depuis albi",Albi,Dieulouard,1,all
+005269,"Fréquence des trains pour Chanac depuis Frépillon",Frépillon,Chanac,1,none
+004885,"Départ de Poitiers arrivée à La Ferté-Alais",Poitiers,La Ferté-Alais,1,none
+007548,"Combien de temps faut-il pour aller a Grasse depuis Beziers",Béziers,Grasse,1,no_accents
+001475,"Je dois aller de Chambly à Étainhus",Chambly,Étainhus,1,none
+002845,"Planifier mon trajet de Bretigny à Saint-Jean-de-Verges",Bretigny,Saint-Jean-de-Verges,1,none
+002288,"Je souhaite un billet de Pont-Remy à Rosny-sous-Bois",Pont-Remy,Rosny-sous-Bois,1,none
+006166,"comment aller de tours à modane",Tours,Modane,1,no_caps
+008530,"Comment va le monde",,,0,none
+004787,"Arriver à Saint-Marcellin en partant de Cordemais",Cordemais,Saint-Marcellin,1,none
+004280,"Quelle gare à Nortkerque en venant de Champagne-sur-Seine",Champagne-sur-Seine,Nortkerque,1,none
+007499,"quel train pour aller de ribécourt-dreslincourt à chamonix-mont-blanc",Ribécourt-Dreslincourt,Chamonix-Mont-Blanc,1,no_caps
+006171,"train sncf de avignon à vierzon forges",Avignon,Vierzon Forges,1,no_caps
+001284,"Distance Jouy-en-Josas Gourdon en train",Jouy-en-Josas,Gourdon,1,none
+009792,"je veux aller a mouroux",,,0,all
+000700,"Comment aller de Châtelaudren à Saint-Blaise-la-Roche Poutay",Châtelaudren,Saint-Blaise-la-Roche Poutay,1,none
+003913,"J'organise un déplacement de Novillars à Bénesse-Maremne",Novillars,Bénesse-Maremne,1,none
+005147,"Je me rends de Noizay à Yerres",Noizay,Yerres,1,none
+005368,"Je cherche un train de Artix à Crouy",Artix,Crouy,1,none
+004594,"Arriver à Dordives au départ de Pessac",Pessac,Dordives,1,none
+000226,"Je pars de Nortkerque à Don ce soir",Nortkerque,Don,1,none
+001416,"Train à destination de Chanteloup-les-Vignes en provenance de Essonnes Robinson",Essonnes Robinson,Chanteloup-les-Vignes,1,none
+001235,"Je pense aller de Bourg-en-Bresse à Nortkerque",Bourg-en-Bresse,Nortkerque,1,none
+009930,"Comment aller à Monybartier",,,0,typos
+007442,"Voyager de Lièusaint à Mothern en train",Lieusaint,Mothern,1,typos
+004977,"Départ de Boissise-le-Roi arrivée à Villefranche",Boissise-le-Roi,Villefranche,1,none
+000003,"Quel train prendre de Saint-Médard-sur-Ille à Brignoud",Saint-Médard-sur-Ille,Brignoud,1,none
+000152,"Quelle est la meilleure façon d'aller de Écouen à Les Sables-d'Olonne",Écouen,Les Sables-d'Olonne,1,none
+009413,"Je veux aller a Saint-Vincent le Chateau",,,0,no_accents
+004458,"Je pars en vacances à Lamure-sur-Azergues depuis Dourges",Dourges,Lamure-sur-Azergues,1,none
+009982,"je cherche oloron-sainte-marie",,,0,no_caps
+001224,"À quelle heure y a-t-il des trains pour Épône au départ de Breuillet Village",Breuillet Village,Épône,1,none
+004305,"Je veux aller à Pont-à-Vendin voir mon ami Camille en partant de Étain",Étain,Pont-à-Vendin,1,none
+000220,"Je cherche un train de Sallanches à Bailleau-le-Pin",Sallanches,Bailleau-le-Pin,1,none
+005708,"Je compte aller à Sous le Boîs depuis La Frette",La Frette,Sous le Bois,1,typos
+006795,"Je cherche comment aller de Saint-Mathurin-sur-Loire à Brassac-les-Mines",Saint-Mathurin-sur-Loire,Brassac-les-Mines,1,typos
+005234,"Options de voyage pour Montfavet depuis Cuers",Cuers,Montfavet,1,none
+008142,"peu importe",,,0,no_caps
+003057,"Combien coûte un billet de Auneau à Tonnay-Charente",Auneau,Tonnay-Charente,1,none
+009384,"je pars a la chapelle aulnay",,,0,all
+008161,"Trop cher",,,0,no_accents
+005656,"trajet express de mohon a les bossons",Mohon,Les Bossons,1,all
+005607,"comment atteindre tournus au départ de riom",Riom,Tournus,1,no_caps
+001310,"Comment aller à Foix depuis Pont-de-l'Arche",Pont-de-l'Arche,Foix,1,none
+008048,"bonjour comment allez-vous",,,0,no_caps
+007207,"Bullet train Les Ramassiers Grésy-sur-Isère",Les Ramassiers,Grésy-sur-Isère,1,typos
+002785,"Je cherche un moyen d'aller de Vigeois à Cravant",Vigeois,Cravant,1,none
+004237,"Je recherche un train de Mende à Vulaines-sur-Seine",Mende,Vulaines-sur-Seine,1,none
+002551,"Gare d'arrivée à Bellevigny en venant de Arenc Euroméditerranée",Arenc Euroméditerranée,Bellevigny,1,none
+006080,"Pössibilités pour aller à Ambérieu-en-Bugey depuis Noyelles-sur-Mer",Noyelles-sur-Mer,Ambérieu-en-Bugey,1,typos
+000702,"Train de nuit de Saint-Florent-sur-Cher à Meaux",Saint-Florent-sur-Cher,Meaux,1,none
+007655,"réserver un train pour saint-andré-de-cubzac depuis la hume",La Hume,Saint-André-de-Cubzac,1,no_caps
+001580,"Je voyage de Yerres à La Teste-de-Buch",Yerres,La Teste-de-Buch,1,none
+007227,"y a-t-il une liaison ferroviaire entre latour-de-carol et montreux-vieux",Latour-de-Carol,Montreux-Vieux,1,all
+005016,"Dernier train pour Villers-sur-Mer depuis Saulon",Saulon,Villers-sur-Mer,1,none
+001067,"Je prévois d'aller de Chaville Rive Droite à La Défense Grande Arche RER E",Chaville Rive Droite,La Défense Grande Arche RER E,1,none
+000864,"Dernier train pour Barr depuis La Fouillouse",La Fouillouse,Barr,1,none
+001866,"De Pougues-les-Eaux vers Saint-Vincent le Château",Pougues-les-Eaux,Saint-Vincent le Château,1,none
+006797,"Je voudrais aller à Jaunay-Clan depuis Goxwiller",Goxwiller,Jaunay-Clan,1,typos
+007366,"quelle gare à haubourdin pour aller à nancy",Haubourdin,Nancy,1,no_caps
+003681,"Fréquence des trains pour Morlaix depuis Mouroux",Mouroux,Morlaix,1,none
+007813,"Je cherche un billet pour Aurec-sur-Loire depuis Lieusaint",Lieusaint,Aurec-sur-Loire,1,typos
+001909,"Arriver à Hundling au départ de Munster",Munster,Hundling,1,none
+006892,"plus court chemin pour saint-pe-de-bigorre dèpuis isse",Issé,Saint-Pé-de-Bigorre,1,all
+001717,"Y a-t-il des trains pour La Bohalle depuis Carpentras",Carpentras,La Bohalle,1,none
+008229,"Controle",,,0,no_accents
+009048,"direction villenave-d'ornon",,,0,no_caps
+000424,"Train direct pour Parempuyre depuis Nexon",Nexon,Parempuyre,1,none
+002961,"Pour me rendre à Hirson Écoles je pars de Belz",Belz,Hirson Écoles,1,none
+007537,"Je pars à Le Verdon-sur-Mer depuis Flez-Cuzy",Flez-Cuzy,Le Verdon-sur-Mer,1,typos
+007488,"y a-t-il des trains pour le meux depuis bas évette",Bas Évette,Le Meux,1,no_caps
+009879,"Direction Barentin",,,0,none
+000249,"Billet train Cannes La Bocca Flez-Cuzy",Cannes La Bocca,Flez-Cuzy,1,none
+001819,"Voyager à Vendôme depuis Sarrebourg en train",Sarrebourg,Vendôme,1,none
+003713,"Mon voyage vers Cambo-les-Bains depuis Harfleur",Harfleur,Cambo-les-Bains,1,none
+004556,"Meilleur train pour Béthune depuis La Chapelle Aulnay",La Chapelle Aulnay,Béthune,1,none
+000537,"De Joigny pour Beaurainville",Joigny,Beaurainville,1,none
+001594,"Voyage Tonnay-Charente Saint-Lô",Tonnay-Charente,Saint-Lô,1,none
+004583,"Je vais à Vitrolles rendre visite à Camille depuis Champlan",Champlan,Vitrolles,1,none
+004652,"Je pars à Maurs rejoindre Camille au départ de Souppes",Souppes,Maurs,1,none
+004591,"Quelle est la meilleure façon d'aller à Ors depuis Bellevue",Bellevue,Ors,1,none
+000036,"Peut-on prendre le train de Malaunay à Graffenstaden",Malaunay,Graffenstaden,1,none
+001487,"Train le moins cher pour Carpentras depuis Nantes",Nantes,Carpentras,1,none
+002918,"Comment accéder à Gros Noyer depuis Balsièges",Balsièges,Gros Noyer,1,none
+000216,"Combien de temps faut-il pour aller de Serqueux à Athis-Mons",Serqueux,Athis-Mons,1,none
+000913,"Kilométrage Garancières Nozières",Garancières,Nozières,1,none
+002037,"Quelle solution pour aller de Saint-Cyprien Arènes à Chamonix Aiguille du Midi",Saint-Cyprien Arènes,Chamonix Aiguille du Midi,1,none
+003903,"Voyager à Miraumont depuis Villedieu-les-Poêles en train",Villedieu-les-Poêles,Miraumont,1,none
+007304,"je vais travailler à mamirolle en partant de garches",Garches,Mamirolle,1,no_caps
+002959,"Correspondance de Tonnay-Charente à Longpont",Tonnay-Charente,Longpont,1,none
+000560,"Je pense me rendre à Val d'Argenteuil depuis Achères Ville",Achères Ville,Val d'Argenteuil,1,none
+008167,"Tourisme",,,0,no_accents
+008312,"promenade",,,0,all
+001775,"Je cherche un train de Monte-Carlo Country Club à Imphy",Monte-Carlo Country Club,Imphy,1,none
+008803,"quel est le prix d'un café",,,0,no_caps
+008693,"je cherche un billet",,,0,all
+006473,"Disponibilité des trains de Lillers à Pont-du-Château",Lillers,Pont-du-Château,1,typos
+003135,"Comment partir de Libourne à Anvin",Libourne,Anvin,1,none
+006450,"Je compte partir de Miniac-Morvan pour Louhans",Miniac-Morvan,Louhans,1,no_accents
+005460,"Il faut que j'arrive à Olette depuis Orange",Orange,Olette,1,none
+004664,"Comment partir de Le Poirier Université à Maisse",Le Poirier Université,Maisse,1,none
+009629,"Direction Garches",,,0,no_accents
+003157,"À quelle heure part le train pour Sévérac depuis Dives-sur-Mer Port Guillaume",Dives-sur-Mer Port Guillaume,Sévérac,1,none
+008963,"Le train est rapide",,,0,typos
+005710,"puis-je aller de lille à lépin-le-lac",Lille,Lépin-le-Lac,1,no_caps
+002060,"Quelle est la meilleure façon d'aller à Sanry-sur-Nied depuis Poix-de-Picardie",Poix-de-Picardie,Sanry-sur-Nied,1,none
+005134,"Renseignements train Tourcoing Bièvres",Tourcoing,Bièvres,1,none
+005145,"Depuis Le Teich vers Metz Nord",Le Teich,Metz Nord,1,none
+001587,"Quelle est la meilleure façon d'aller de Halsou à Mennessis",Halsou,Mennessis,1,none
+002110,"De Étigny jusqu'à Chaumont",Étigny,Chaumont,1,none
+000555,"Un billet de Hoerdt pour Ménil Flin s'il vous plaît",Hoerdt,Ménil Flin,1,none
+001353,"Je veux voyager confortablement de Fougeray à Trilport",Fougeray,Trilport,1,none
+006198,"itinéraire le plus rapide de avenue henri martin à aiguebelle",Avenue Henri Martin,Aiguebelle,1,no_caps
+003613,"Je cherche comment me rendre de Laissey à Maillé",Laissey,Maillé,1,none
+009768,"direction marsac-sur-l'isle",,,0,all
+000012,"À quelle heure y a-t-il des trains de Merxheim à Bétaille",Merxheim,Bétaille,1,none
+003108,"Train direct pour Base Aérienne depuis Ogeu-les-Bains",Ogeu-les-Bains,Base Aérienne,1,none
+001131,"Planifier mon trajet de Chemin d'Antony à Bréval",Chemin d'Antony,Bréval,1,none
+000098,"Comment partir de Herchies à Montreuil sur Mer",Herchies,Montreuil sur Mer,1,none
+000337,"Je souhaite prendre le train de Veynes Dévoluy à Labruguière",Veynes Dévoluy,Labruguière,1,none
+000981,"Partir de Nançois pour aller à Carhaix-Plouguer",Nançois,Carhaix-Plouguer,1,none
+002824,"Je voudrais aller de Chaponval à Saint-Ouen-l'Aumône Liesse",Chaponval,Saint-Ouen-l'Aumône Liesse,1,none
+006758,"premier train pour l'arbresle depuis pernes",Pernes,L'Arbresle,1,no_caps
+000654,"Premier train de Chaponval à La Crau",Chaponval,La Crau,1,none
+001533,"Train SNCF de Quimper à Saint-Priest-Taurion",Quimper,Saint-Priest-Taurion,1,none
+004739,"À quelle heure y a-t-il des trains de Ménil Flin à Blaisy-Bas",Ménil Flin,Blaisy-Bas,1,none
+006113,"je voudrais ailer de plestan a saint-pol-sur-ternoise",Plestan,Saint-Pol-sur-Ternoise,1,all
+008466,"La gare est grande",,,0,typos
+003427,"Je pars de Saillans à Escaudœuvres ce soir",Saillans,Escaudœuvres,1,none
+004981,"Y a-t-il une liaison ferroviaire entre La Valbonne et Saint-Laurent-de-la-Prée",La Valbonne,Saint-Laurent-de-la-Prée,1,none
+009476,"train poûr futuroscope",,,0,all
+004261,"Voyager à Clelles depuis Breteil en train",Breteil,Clelles,1,none
+003609,"À quelle heure y a-t-il des trains de Hatrize à Gironde-sur-Dropt",Hatrize,Gironde-sur-Dropt,1,none
+007666,"Est-ce possible d'aller a Farschviller depuis Maurois",Maurois,Farschviller,1,no_accents
+001092,"Moyen le plus rapide d'aller de Fontaine-le-Port à Saint-Omer",Fontaine-le-Port,Saint-Omer,1,none
+006452,"je me rends à invalides depuis montsûrs",Montsûrs,Invalides,1,no_caps
+005992,"prix du billet de bantzenheim à la charité-sur-loire",Bantzenheim,La Charité-sur-Loire,1,no_caps
+001586,"Je cherche comment aller à Tergnier depuis Pavilly",Pavilly,Tergnier,1,none
+003743,"Comment rejoindre Givet en partant de Corgoloin",Corgoloin,Givet,1,none
+007211,"trajet express de le puy-en-velay à montérolier",Le Puy-en-Velay,Montérolier,1,no_caps
+005233,"Y a-t-il des trains de Sierck-les-Bains à Marmagne sous Creusot",Sierck-les-Bains,Marmagne sous Creusot,1,none
+006717,"je dois atteindre ria-sirach au départ de mussidan",Mussidan,Ria-Sirach,1,no_caps
+001878,"Je veux prendre le train pour Matzenheim depuis Fourchambault",Fourchambault,Matzenheim,1,none
+006161,"Y a-t-il une liaison ferroviaire entre Illiers-Combray et Egletons",Illiers-Combray,Égletons,1,no_accents
+001778,"Je prévois d'aller de Bruges à Jarrie",Bruges,Jarrie,1,none
+002171,"Réserver un billet pour Artenay depuis Avallon",Avallon,Artenay,1,none
+009248,"Direction Sathonay",,,0,none
+002608,"Je pars en vacances à Reuilly depuis Labège Village",Labège Village,Reuilly,1,none
+001722,"Prix du train de Auboué à Avenue du Président Kennedy Maison de Radio France",Auboué,Avenue du Président Kennedy Maison de Radio France,1,none
+008388,"Mot de passe",,,0,none
+007608,"Je dois me rendre de Bonson a Gaillon demain",Bonson,Gaillon,1,no_accents
+001496,"Mon trajet de Le Soler à Anse Halte",Le Soler,Anse Halte,1,none
+002236,"Horaires des trains de Nuits sous Ravières à Ingrandes sur Vienne",Nuits sous Ravières,Ingrandes sur Vienne,1,none
+009562,"Je veux aller à Bruyères",,,0,none
+009867,"Je cherche La Brillanne",,,0,none
+004018,"Y a-t-il des trains de Saint-Priest à Port-de-Bouc",Saint-Priest,Port-de-Bouc,1,none
+003441,"J'envisage d'aller à Beaumont-le-Roger depuis Villers-Bretonneux",Villers-Bretonneux,Beaumont-le-Roger,1,none
+006389,"Correspondance de Leforest a Plouharnel",Leforest,Plouharnel,1,no_accents
+007829,"Dernier train de Monsempron-Libos a Lison",Monsempron-Libos,Lison,1,no_accents
+001105,"Quelle solution pour aller à Sénas depuis Bouchain",Bouchain,Sénas,1,none
+005884,"Je cherche un trajet agreable de Escalquens a Boucoiran-et-Nozieres",Escalquens,Boucoiran-et-Nozières,1,no_accents
+004309,"Dernier train pour Les Clairières de Verneuil depuis Abbaretz",Abbaretz,Les Clairières de Verneuil,1,none
+006498,"Train partant de Chabons pour Saint-Christophe-Vallon",Châbons,Saint-Christophe-Vallon,1,no_accents
+001391,"Je dois me rendre à Pont de Sallaumines depuis Roubaix demain",Roubaix,Pont de Sallaumines,1,none
+008570,"Je ne comprends pqs",,,0,typos
+004815,"À quelle heure part le train de Tonnay-Charente à Thiennes",Tonnay-Charente,Thiennes,1,none
+008416,"je veux juste aller quelque part",,,0,all
+005214,"Besoin d'aller à Boves depuis Limoux",Limoux,Boves,1,none
+009894,"Train pour Andelot-en-Montagne",,,0,none
+009754,"Je veux allèr à Saint-Laurent-de-la-Prée",,,0,typos
+008678,"le trrain est rapide",,,0,all
+007679,"Trajet planifié de Nerpuy à Caudrot",Nerpuy,Caudrot,1,typos
+007555,"planifier mon trajet de brebières à montigny",Brebières,Montigny,1,no_caps
+009210,"Comment aller a La Fontaine",,,0,no_accents
+001327,"Réserver un train pour Aigues-Mortes depuis Apach",Apach,Aigues-Mortes,1,none
+007484,"à quelle heure part le train de bollène la croisière à noisy-le-sec",Bollène La Croisière,Noisy-le-Sec,1,no_caps
+005886,"Comment me rendre a Vernouillet depuis Carhaix-Plouguer rapidement",Carhaix-Plouguer,Vernouillet,1,no_accents
+004358,"Combien de kilomètres de Briouze à Chamousset",Briouze,Chamousset,1,none
+008211,"vacances",,,0,no_caps
+006592,"Quelle est la durée du trajet de Taconnaz à Mâcon",Taconnaz,Mâcon,1,typos
+008591,"où que ce soit",,,0,no_caps
+005795,"premier train de saint-michel-sur-meurthe à bassens",Saint-Michel-sur-Meurthe,Bassens,1,no_caps
+001113,"Plus court chemin de Montsûrs à Chanteloup-les-Vignes",Montsûrs,Chanteloup-les-Vignes,1,none
+009075,"Je pars à Le Cateau-Cambrésis",,,0,none
+002869,"Quel train pour aller à Saint-Rome-de-Cernon depuis Issy Val de Seine",Issy Val de Seine,Saint-Rome-de-Cernon,1,none
+000131,"Besoin d'un train pour Montsoult depuis Saint-Yrieix-la-Perche",Saint-Yrieix-la-Perche,Montsoult,1,none
+001006,"Trajet optimal pour Limoges Bénédictins depuis La Teste-de-Buch",La Teste-de-Buch,Limoges Bénédictins,1,none
+008406,"Remboursement",,,0,none
+004135,"Trajet express de Vic-sur-Cère à Fouday",Vic-sur-Cère,Fouday,1,none
+001896,"Gare d'arrivée à Saint-Hilaire-de-Riez en venant de Tessonnières",Tessonnières,Saint-Hilaire-de-Riez,1,none
+008182,"conversatipn",,,0,all
+008639,"c'ezt complique",,,0,all
+008481,"trës bien",,,0,all
+000662,"Je voudrais aller à Montaut Bétharram depuis Brunoy",Brunoy,Montaut Bétharram,1,none
+009255,"je pars à valleiry",,,0,no_caps
+003004,"Quelle solution pour aller de Villetaneuse Université à Russ Hersbach",Villetaneuse Université,Russ Hersbach,1,none
+005438,"Depuis Dunkerque vers Charleville-Mézières",Dunkerque,Charleville-Mézières,1,none
+002756,"Possibilités pour aller à Calonne-Ricouart depuis Rocamadour",Rocamadour,Calonne-Ricouart,1,none
+003191,"Fréquence des trains pour Kerhuon depuis Combs-la-Ville",Combs-la-Ville,Kerhuon,1,none
+005968,"existe-t-il des trains pour dugny depuis donjeux",Donjeux,Dugny,1,all
+002279,"Je dois me rendre à Tullins Fures depuis Villefranche-de-Rouergue demain",Villefranche-de-Rouergue,Tullins Fures,1,none
+000332,"Je rends visite à des amis à Vauxaillon depuis Limoux Flassian",Limoux Flassian,Vauxaillon,1,none
+002268,"Dernier départ de Sotteville-lès-Rouen pour Précy-sur-Oise",Sotteville-lès-Rouen,Précy-sur-Oise,1,none
+005459,"Je veux prendre le train de Cannes La Bocca à Brandérion",Cannes La Bocca,Brandérion,1,none
+006279,"Comment aller à Us depuis Vern-sur-Seiche",Vern-sur-Seiche,Us,1,typos
+000250,"Quelle gare à Maisons-Laffitte en venant de Guérard",Guérard,Maisons-Laffitte,1,none
+005821,"je pars de bonnieres-sur-seine a lentilly charpenay ce soir",Bonnières-sur-Seine,Lentilly Charpenay,1,all
+002217,"J'aimerais un billet de Montrond-les-Bains à Champagnole Paul-Émile Victor",Montrond-les-Bains,Champagnole Paul-Émile Victor,1,none
+006683,"Je voudrais aller a Orgerus depuis Castelnaudary",Castelnaudary,Orgerus,1,no_accents
+003348,"Se rendre à La Ferté-Saint-Aubin depuis Bourg-Bruche en train",Bourg-Bruche,La Ferté-Saint-Aubin,1,none
+003782,"Quel est le meilleur moyen d'aller de Hesdigneul-lès-Boulogne à Selles-Saint-Denis",Hesdigneul-lès-Boulogne,Selles-Saint-Denis,1,none
+000839,"Je cherche un billet pour Auxonne depuis Saint-Denis-des-Murs",Saint-Denis-des-Murs,Auxonne,1,none
+009200,"Je pars à La Possonnière",,,0,typos
+003898,"Besoin d'aller de La Taye à Ronchin",La Taye,Ronchin,1,none
+001060,"Existe-t-il des trains pour Chamonix-Mont-Blanc depuis Noizay",Noizay,Chamonix-Mont-Blanc,1,none
+007595,"quel train prendre pour parc des expositions depuis étigny",Étigny,Parc des Expositions,1,no_caps
+007066,"je veux prendre le train pour peyrilhac depuis bruyeres",Bruyères,Peyrilhac,1,all
+008592,"Je veux réserver un hôtel",,,0,none
+001710,"Fréquence des trains de Mouroux à Dannes",Mouroux,Dannes,1,none
+008708,"Contrôle",,,0,none
+001748,"Fréquence des trains pour Pau depuis Valleiry",Valleiry,Pau,1,none
+001323,"Je pense me rendre à Neuville-sur-Sarthe depuis Montreuil",Montreuil,Neuville-sur-Sarthe,1,none
+000194,"Partir de Raedersheim en direction de Graffenstaden",Raedersheim,Graffenstaden,1,none
+008304,"intelligence aryificielle",,,0,all
+009915,"Direction Nogent-le-Rotrou",,,0,no_accents
+001189,"Combien de temps faut-il pour aller de Achères Grand Cormier à Bassens",Achères Grand Cormier,Bassens,1,none
+006964,"itinéraire saint-lothain aubiat",Saint-Lothain,Aubiat,1,no_caps
+001088,"Existe-t-il des trains pour Petit Jouy depuis Saint-Rambert-d'Albon",Saint-Rambert-d'Albon,Petit Jouy,1,none
+001873,"Besoin d'un train de Fegersheim à Les Abrets",Fegersheim,Les Abrets,1,none
+004335,"Dernier départ de Tracy pour Vic",Tracy,Vic,1,none
+007633,"Pour aller a Orchamps je pars de Flavy-le-Martel",Flavy-le-Martel,Orchamps,1,no_accents
+005975,"tarif train petit-croix gilley",Petit-Croix,Gilley,1,no_caps
+003600,"Besoin d'aller à Montfort-sur-Meu depuis La Réole",La Réole,Montfort-sur-Meu,1,none
+001178,"Quelle gare à Chazay pour aller à Dorlisheim",Chazay,Dorlisheim,1,none
+006562,"Combien de temps dure le trajet de Nouan-le-Fuzelier a Collioure",Nouan-le-Fuzelier,Collioure,1,no_accents
+005397,"Options de voyage pour Villiers-sur-Marne depuis Montsûrs",Montsûrs,Villiers-sur-Marne,1,none
+007072,"prix du train pour liverdun depuis valence d'agen",Valence d'Agen,Liverdun,1,no_caps
+009881,"Comment aller a Landerneau",,,0,no_accents
+008585,"Quelle est la capitale de la France",,,0,typos
+009130,"Je pars a Villars-les-Dombes",,,0,no_accents
+007161,"Quelle est la meilleure option pour ailer à Thésée depuis Jarville-la-Malgrange",Jarville-la-Malgrange,Thésée,1,typos
+005814,"déplacement en train de landas à chevaigné",Landas,Chevaigné,1,no_caps
+004039,"Aller à Chessy depuis Lamonzie-Saint-Martin en train",Lamonzie-Saint-Martin,Chessy,1,none
+007731,"trajet en train pour louhans depuis aigueperse",Aigueperse,Louhans,1,all
+005945,"Moyen le plus rapide d'aller de Rémilly à Limeray",Rémilly,Limeray,1,typos
+001582,"Dernier départ de Pouzauges pour Die",Pouzauges,Die,1,none
+005941,"Voyage Saint-Amarin Saint-Gaudens",Saint-Amarin,Saint-Gaudens,1,no_accents
+003676,"Train direct pour Garches depuis Lourches",Lourches,Garches,1,none
+001420,"Je recherche un train de Pamproux à Peyrehorade",Pamproux,Peyrehorade,1,none
+000951,"Réserver un billet de Margaux à Les Mais",Margaux,Les Mais,1,none
+007175,"j'aimerais un billet de balagny a tergnier",Balagny,Tergnier,1,all
+004154,"Combien coûte un billet de Ruminghem à Stephansfeld",Ruminghem,Stephansfeld,1,none
+006006,"Premier train de Beillant a Chambourg-sur-Indre",Beillant,Chambourg-sur-Indre,1,no_accents
+003739,"Je cherche un moyen d'aller à Ustaritz Jatxou depuis Prunay",Prunay,Ustaritz Jatxou,1,none
+006904,"Comment aller de Caen a Quiberon",Caen,Quiberon,1,no_accents
+007759,"train à destination de carbonne en provenance de chars",Chars,Carbonne,1,no_caps
+005106,"Comment aller à Simiane-Collongue depuis Courbevoie",Courbevoie,Simiane-Collongue,1,none
+009541,"Je veux aller à Farbus",,,0,none
+002903,"Moyen le plus rapide d'aller de Mandelieu-la-Napoule à Avoudrey",Mandelieu-la-Napoule,Avoudrey,1,none
+007339,"je vais de port-de-bouc à montgeroult la semaine prochaine",Port-de-Bouc,Montgeroult,1,no_caps
+006132,"je cherche un moyen d'aller de saujon à pamproux",Saujon,Pamproux,1,no_caps
+005724,"Je dois atteindre Broôns au départ de Campagnac",Campagnac,Broons,1,typos
+004953,"Prix du billet de Villeneuve-la-Guyard à Le Plessis-Belleville",Villeneuve-la-Guyard,Le Plessis-Belleville,1,none
+009187,"Je cherche Turckheim",,,0,no_accents
+006541,"nombre de trains quotidiens de pontchaillou a le vernet d'ariege",Pontchaillou,Le Vernet d'Ariège,1,all
+007597,"combièn coute un billet de vireux-molhain a muret",Vireux-Molhain,Muret,1,all
+002151,"Horaires des trains pour Sept-Saulx depuis Gargan",Gargan,Sept-Saulx,1,none
+005947,"Trajet optimal de Dormans à Ronchin",Dormans,Ronchin,1,typos
+003393,"Quelle solution pour aller à Le Buet depuis Goncelin",Goncelin,Le Buet,1,none
+004669,"Je voudrais aller à Champigny sur Yonne depuis Cize",Cize,Champigny sur Yonne,1,none
+007551,"Je vais a Macon rendre visite a Manon depuis Abbeville",Abbeville,Mâcon,1,no_accents
+004846,"Est-ce possible d'aller à Valence depuis Lunas",Lunas,Valence,1,none
+004091,"Je cherche un billet de Hayange à Chamarande",Hayange,Chamarande,1,none
+006973,"Comment voyager a Pouzauges depuis Campagnac",Campagnac,Pouzauges,1,no_accents
+006442,"Train direct de Froncles Buxières à Chambéry",Froncles Buxières,Chambéry,1,typos
+000744,"Train de nuit de Les Coquetiers à Janzé",Les Coquetiers,Janzé,1,none
+003502,"Billet train Argentière Le Haut Banc",Argentière,Le Haut Banc,1,none
+001989,"Train Chapeauroux La Hume",Chapeauroux,La Hume,1,none
+005618,"je cherche comment me rendre à aulnoye-aymeries depuis baume-les-dames",Baume-les-Dames,Aulnoye-Aymeries,1,no_caps
+001273,"Voyage en train pour La Verpillière depuis Bruyères",Bruyères,La Verpillière,1,none
+002929,"Combien de temps faut-il pour aller de Pont-à-Vendin à Hoerdt",Pont-à-Vendin,Hoerdt,1,none
+004696,"Besoin d'un train de Bois-d'Oingt à Les Ormes",Bois-d'Oingt,Les Ormes,1,none
+008701,"je cherche un billet",,,0,no_caps
+003768,"Plus court chemin de Chaponost à Allée Royale",Chaponost,Allée Royale,1,none
+007898,"train en provenance de dardilly les mouilles vers tenay",Dardilly Les Mouilles,Tenay,1,no_caps
+002191,"Préparer mon départ de Arbois pour Rivesaltes",Arbois,Rivesaltes,1,none
+009829,"Je veux aller à Toul",,,0,none
+004352,"Je veux un billet de La Joux pour Trie-Château",La Joux,Trie-Château,1,none
+007586,"Je voudrais aller a Vireux-Molhain depuis Sierck-les-Bains",Sierck-les-Bains,Vireux-Molhain,1,no_accents
+004895,"Des trains circulent-ils entre Gilly-sur-Loire et Yerres",Gilly-sur-Loire,Yerres,1,none
+005199,"Avec mes collègues Thomas et Pierre, je pars de Foucart pour Tournus",Foucart,Tournus,1,none
+005522,"Disponibilité des trains de Meung-sur-Loire à Mauzé-sur-le-Mignon",Meung-sur-Loire,Mauzé-sur-le-Mignon,1,none
+002020,"Je dois me rendre de La Ricamarie à Aulnay-sous-Bois demain",La Ricamarie,Aulnay-sous-Bois,1,none
+002435,"Train le moins cher de Steenwerck à Fourqueux",Steenwerck,Fourqueux,1,none
+008209,"Où que ce soit",,,0,typos
+006366,"j'organise un deplacement a ors depuis lavillletertre",Lavilletertre,Ors,1,all
+005674,"je souhaite aller de porchefontaine à balagny",Porchefontaine,Balagny,1,no_caps
+005574,"Avec Marc et Emma, je veux aller de Lauterbourg à Rochefort",Lauterbourg,Rochefort,1,none
+006141,"je dois aller à donjeux depuis bourgoin-jallieu",Bourgoin-Jallieu,Donjeux,1,no_caps
+001894,"Quelle est la meilleure option pour aller de Harfleur à Mesves",Harfleur,Mesves,1,none
+006761,"Itineraire Maintenon Coat Guegan",Maintenon,Coat Guégan,1,no_accents
+005318,"Je cherche un train de Gaillon à Ermont",Gaillon,Ermont,1,none
+000482,"Train en direction de Ludres au départ de Lozanne",Lozanne,Ludres,1,none
+003046,"Je cherche comment me rendre de Guichen à Mâcon",Guichen,Mâcon,1,none
+001079,"Quel est le meilleur moyen d'aller de Conlie à Drancy",Conlie,Drancy,1,none
+001783,"Je recherche un train pour Hayange depuis Rabastens",Rabastens,Hayange,1,none
+007772,"Je compte partir de Saint-Amand-les-Eaux pour Fougeray",Saint-Amand-les-Eaux,Fougeray,1,typos
+006340,"je souhaite un billet de heilles a montbartier",Heilles,Montbartier,1,all
+003230,"Trajet ferroviaire Chézy-sur-Marne Athis-Mons",Chézy-sur-Marne,Athis-Mons,1,none
+008096,"Lorem ipsum dolor sit amet",,,0,none
+001019,"Train le moins cher pour Bourg-Saint-Maurice depuis Porchefontaine",Porchefontaine,Bourg-Saint-Maurice,1,none
+001649,"Partir de Halsou en direction de Le Raincy",Halsou,Le Raincy,1,none
+002431,"Comment rejoindre Berthelming en partant de Tacoignières",Tacoignières,Berthelming,1,none
+003907,"Mon voyage vers Sermaise depuis Les Boullereaux Champigny",Les Boullereaux Champigny,Sermaise,1,none
+008910,"Compte",,,0,typos
+000854,"Connexion ferroviaire Pierre-Buffière Sainte-Maure",Pierre-Buffière,Sainte-Maure,1,none
+007750,"Je souhaite aller à Bonneville depuis Auch",Auch,Bonneville,1,typos
+007314,"a quelle heure y a-t-il des trains pour pierrelâtte au depart de eguzon-chantome",Éguzon-Chantôme,Pierrelatte,1,all
+005476,"Je cherche comment me rendre à Mesvres depuis Magneux",Magneux,Mesvres,1,none
+007706,"Partir de Lacourtensourt en direction de Ruffec",Lacourtensourt,Ruffec,1,typos
+007681,"je dois aller de grigny le sablon a saint-saviol",Grigny le Sablon,Saint-Saviol,1,all
+003254,"Comment me rendre à Lesquin depuis Bruyères rapidement",Bruyères,Lesquin,1,none
+001175,"Tarif train Saint-Étienne-de-Montluc Ussel",Saint-Étienne-de-Montluc,Ussel,1,none
+009037,"Je veux aller à Saint-Aigulin",,,0,none
+003608,"Je dois aller de Plouharnel à Bourgneuf-en-Retz aujourd'hui",Plouharnel,Bourgneuf-en-Retz,1,none
+008038,"Génïal",,,0,typos
+003840,"Moyen le plus rapide d'aller de Saint-Blaise-la-Roche Poutay à Nogent-sur-Vernisson",Saint-Blaise-la-Roche Poutay,Nogent-sur-Vernisson,1,none
+008119,"n'importe où",,,0,no_caps
+006089,"a quelle heure part le train de chabrus a lutzelhouse",Chabris,Lutzelhouse,1,all
+005180,"Kilométrage Tieffenbach La Ciotat",Tieffenbach,La Ciotat,1,none
+006902,"Je cherche un train pour La Brohinière depuis Meyrargues",Meyrargues,La Brohinière,1,typos
+001158,"Trajet optimal de Magland à Sélestat",Magland,Sélestat,1,none
+009022,"billet pour damiatte",,,0,no_caps
+006671,"Nombre de trains quotidiens pour Diemeringen depuis Noyon",Noyon,Diemeringen,1,typos
+007000,"Je vais a Brimeux depuis La Guerche-sur-l'Aubois la semaine prochaine",La Guerche-sur-l'Aubois,Brimeux,1,no_accents
+008298,"Aidez-moi s'il vous plait",,,0,no_accents
+006831,"Peut-on prendre le train de Chevaigne a La Loupe",Chevaigné,La Loupe,1,no_accents
+004699,"Je vais à La Fouillouse depuis Nantes la semaine prochaine",Nantes,La Fouillouse,1,none
+000496,"Départ prévu de Laboissière pour Boulouris sur Mer",Laboissière,Boulouris sur Mer,1,none
+003557,"Je cherche un billet pour Maisons-Laffitte depuis Louvroil",Louvroil,Maisons-Laffitte,1,none
+006191,"Reserver un train de Dompierre Sept Fons a Agde",Dompierre Sept Fons,Agde,1,no_accents
+000759,"Y a-t-il des trains de Saint-Florent-sur-Cher à Ors",Saint-Florent-sur-Cher,Ors,1,none
+000357,"Quelle gare à Arleux en venant de Landry",Landry,Arleux,1,none
+003565,"Comment me rendre à Talence Médoquine depuis Porchefontaine",Porchefontaine,Talence Médoquine,1,none
+009522,"Comment aller a Montgeron",,,0,no_accents
+001623,"Réservation Thann Benfeld",Thann,Benfeld,1,none
+005990,"je dois aller à marcheprime depuis château-thierry",Château-Thierry,Marcheprime,1,no_caps
+002902,"Intercités de Grandvillars à Hellemmes",Grandvillars,Hellemmes,1,none
+006635,"Arriver à Rang-du-Fliers en partant de Aix-les-Bains le Revard",Aix-les-Bains le Revard,Rang-du-Fliers,1,typos
+002075,"Kilométrage Montluçon Rimard Suèvres",Montluçon Rimard,Suèvres,1,none
+009106,"Je pars à Issy-les-Moulineaux",,,0,none
+007043,"itinerqire heilles montreuil-sur-ille",Heilles,Montreuil-sur-Ille,1,all
+001288,"Je planifie un voyage de Saint-Étienne La Terrasse à Vinça",Saint-Étienne La Terrasse,Vinça,1,none
+008421,"Remboursement",,,0,no_accents
+000200,"Je pense me rendre à Plestan depuis Châteaubriant",Châteaubriant,Plestan,1,none
+002083,"Comment partir à Quiberon depuis Savy-Berlette",Savy-Berlette,Quiberon,1,none
+008192,"Je ne saus pas",,,0,typos
+007514,"Je cherche comment aller de Les Cauquillous a Domont",Les Cauquillous,Domont,1,no_accents
+000182,"Je veux aller à Vern-sur-Seiche voir mon ami Emma en partant de Précy-sur-Oise",Précy-sur-Oise,Vern-sur-Seiche,1,none
+000994,"Je veux aller à Javel voir mon ami Victor en partant de Cholet",Cholet,Javel,1,none
+001145,"Je voyage de Meulan à Magnac",Meulan,Magnac,1,none
+000825,"Informations train Saint-Agne Rive-de-Gier",Saint-Agne,Rive-de-Gier,1,none
+004775,"Quelle est la durée du trajet de Chanac à Saint-Pierre-la-Cour",Chanac,Saint-Pierre-la-Cour,1,none
+000170,"Comment me rendre à Mouy depuis Pers",Pers,Mouy,1,none
+008620,"Vacances",,,0,no_accents
+006591,"il faut que j'arrive à rosa parks depuis pihen-lès-guînes",Pihen-lès-Guînes,Rosa Parks,1,no_caps
+005352,"Je souhaite aller de Mohon à Vosves",Mohon,Vosves,1,none
+002378,"Intercités de Pontcharra sur Bréda à Saint-Fargeau-Ponthierry",Pontcharra sur Bréda,Saint-Fargeau-Ponthierry,1,none
+007089,"TGV pour Wisches depuis Audruicq",Audruicq,Wisches,1,typos
+009935,"Billet pour Bons-en-Chablais",,,0,no_accents
+007400,"Je planifie un voyage a Sannois depuis Blangy-sur-Bresle",Blangy-sur-Bresle,Sannois,1,no_accents
+002881,"Billet train Baraqueville Carcenac Peyralès Croix du Prince",Baraqueville Carcenac Peyralès,Croix du Prince,1,none
+004608,"Train en direction de Vieux-Thann au départ de Sucé-sur-Erdre",Sucé-sur-Erdre,Vieux-Thann,1,none
+007786,"Avec mes amus Albert et Paul, je voudrais aller de Saint-Étienne-du-Rouvray à Auboué",Saint-Étienne-du-Rouvray,Auboué,1,typos
+007258,"existe-t-il des trains de villeneuve-loubet à pont-sur-yonne",Villeneuve-Loubet,Pont-sur-Yonne,1,no_caps
+006433,"je me rends de vauvert à vivoin",Vauvert,Vivoin,1,no_caps
+008035,"merci beaûcoup",,,0,all
+004864,"Quel train prendre pour Us depuis Lancey",Lancey,Us,1,none
+003790,"Plus court chemin de Retiers à Uckange",Retiers,Uckange,1,none
+009436,"Je cherche Montsurs",,,0,no_accents
+001704,"Connexion ferroviaire Bologne Bourgtheroulde",Bologne,Bourgtheroulde,1,none
+006573,"Je cherche comment aller de Saint-Michel Notre-Dame a Montendre",Saint-Michel Notre-Dame,Montendre,1,no_accents
+002991,"Mon déplacement de Bischwiller à Champagné",Bischwiller,Champagné,1,none
+006605,"ter de mortcerf à pleudihen-sur-rance",Mortcerf,Pleudihen-sur-Rance,1,no_caps
+002984,"Aller à Fontaines depuis Dourdan La Forêt en train",Dourdan La Forêt,Fontaines,1,none
+003748,"Train en provenance de Bréval vers Louroux-de-Bouble",Bréval,Louroux-de-Bouble,1,none
+008597,"Peu importe",,,0,typos
+006077,"Je voudrais aller à Rully depuis Yvhoux",Ychoux,Rully,1,typos
+001032,"Je dois atteindre Olette au départ de Valdahon Camp Militaire",Valdahon Camp Militaire,Olette,1,none
+003559,"Pour aller à Mérignac Arlac je pars de Saint-Priest",Saint-Priest,Mérignac Arlac,1,none
+004476,"Quelle est la meilleure façon d'aller à Chamousset depuis Nogent-sur-Vernisson",Nogent-sur-Vernisson,Chamousset,1,none
+002439,"Je pars pour Urt depuis Romanèche-Thorins ce soir",Romanèche-Thorins,Urt,1,none
+003197,"J'envisage d'aller à Lavilletertre depuis Juvisy-sur-Orge",Juvisy-sur-Orge,Lavilletertre,1,none
+001112,"Horaires des trains de Pagny-sur-Meuse à Poligny",Pagny-sur-Meuse,Poligny,1,none
+004187,"J'organise un déplacement de Gramat à Fontainebleau",Gramat,Fontainebleau,1,none
+007159,"Comment me rendre à Achères Grand Cormier depuis Rûngis La Fraternelle",Rungis La Fraternelle,Achères Grand Cormier,1,typos
+008713,"Le train est rapide",,,0,none
+004656,"Quelle est la durée du trajet de Pont-de-Buis à Château-Renault",Pont-de-Buis,Château-Renault,1,none
+003167,"Mon trajet de Coulommiers à Preignac",Coulommiers,Preignac,1,none
+009748,"je cherche trracy",,,0,all
+003562,"Pour aller à Aubazines je pars de Menars",Menars,Aubazines,1,none
+000400,"Train direct de Sous le Bois à Gisors",Sous le Bois,Gisors,1,none
+000434,"Comment puis-je aller de Étigny à Chaponost",Étigny,Chaponost,1,none
+009378,"Billet pour Saint-Lothain",,,0,typos
+009991,"Direction Preignac",,,0,none
+003500,"Réserver un train de Don à Eymoutiers Vassivière",Don,Eymoutiers Vassivière,1,none
+009201,"Je cherche Varennes-sur-Allier",,,0,no_accents
+000278,"Arriver à Condé-sur-Huisne en partant de Vions",Vions,Condé-sur-Huisne,1,none
+002010,"Je cherche un moyen d'aller de Montendre à Sarlat-la-Canéda",Montendre,Sarlat-la-Canéda,1,none
+004812,"Premier train de Neau à Sotteville-lès-Rouen",Neau,Sotteville-lès-Rouen,1,none
+006508,"Prix du billet de Sierck-les-Bains a Saint-Seurin-sur-l'Isle",Sierck-les-Bains,Saint-Seurin-sur-l'Isle,1,no_accents
+002168,"Je pars de Morteau vers Caen",Morteau,Caen,1,none
+003200,"Je dois atteindre Cercottes au départ de Brou",Brou,Cercottes,1,none
+004633,"Y a-t-il de la place dans les trains de La Ferté-Bernard à Générac",La Ferté-Bernard,Générac,1,none
+002241,"Ticket train Mulhouse Musées Pontoise",Mulhouse Musées,Pontoise,1,none
+007453,"Trajet planifie de Jaunay-Clan a Montreuil-sur-Therain",Jaunay-Clan,Montreuil-sur-Thérain,1,no_accents
+008093,"c'est bien",,,0,no_caps
+007870,"Partir de Épinay-sur-Orge pour aller à Mesves",Épinay-sur-Orge,Mesves,1,typos
+002074,"Comment aller à Saint-Jean-de-Losne depuis Lavilletertre",Lavilletertre,Saint-Jean-de-Losne,1,none
+003953,"Quelle est la meilleure option pour aller à Caulnes depuis Mionnay",Mionnay,Caulnes,1,none
+004004,"Besoin de me rendre à Courthézon depuis Bléré",Bléré,Courthézon,1,none
+004034,"Un billet de Angerville à Jeumont s'il vous plaît",Angerville,Jeumont,1,none
+003878,"Train en direction de Villefranche-sur-Mer au départ de Mende",Mende,Villefranche-sur-Mer,1,none
+005745,"Y a-t-il des trains poùr Saint-Lothain depuis Saint-Erme-Outre-et-Ramecourt",Saint-Erme-Outre-et-Ramecourt,Saint-Lothain,1,typos
+005766,"je dois me rendre de mende a sainte-colombe septveilles demain",Mende,Sainte-Colombe Septveilles,1,all
+002298,"De Montrond-les-Bains pour Entzheim",Montrond-les-Bains,Entzheim,1,none
+001482,"Transport ferroviaire de Banassac à Langeais",Banassac,Langeais,1,none
+009952,"Train pour Penne-d'Agenais",,,0,none
+001078,"Un billet de Pont-de-Buis à Marbache s'il vous plaît",Pont-de-Buis,Marbache,1,none
+007472,"horaires des trains de langeais a longuerue",Langeais,Longuerue,1,all
+002415,"Je cherche un moyen d'aller de Crépy à Carhaix-Plouguer",Crépy,Carhaix-Plouguer,1,none
+009160,"je pars à tessonnières",,,0,no_caps
+006472,"Besoin d'un train de Laboissiere a Vertou",Laboissière,Vertou,1,no_accents
+006459,"besoin d'aller de croix du prince à saint-germain-des-fossés",Croix du Prince,Saint-Germain-des-Fossés,1,no_caps
+002124,"Gare de départ à Marne-la-Vallée Chessy pour Chalais",Marne-la-Vallée Chessy,Chalais,1,none
+002955,"Changement de train de Sommery à Notre-Dame-d'Oé",Sommery,Notre-Dame-d'Oé,1,none
+001736,"Comment me rendre à Laroque-Timbaut depuis Pornic rapidement",Pornic,Laroque-Timbaut,1,none
+006622,"mon trajet de sarrançe a beaune",Sarrance,Beaune,1,all
+003696,"J'organise un déplacement à Fontainebleau depuis Chamarande",Chamarande,Fontainebleau,1,none
+006728,"je dois aller de vauvert à chagny",Vauvert,Chagny,1,no_caps
+005165,"Billet train Loches Massy Europe",Loches,Massy Europe,1,none
+009391,"je pars a la plaine stade de france",,,0,all
+008291,"Conseillez-moi",,,0,none
+005621,"Je pense aller de Salles-Courbatiès à Embrun",Salles-Courbatiès,Embrun,1,typos
+004800,"Voyager à Boissise-le-Roi depuis Luc-la-Primaube en train",Luc-la-Primaube,Boissise-le-Roi,1,none
+000722,"Je dois me rendre à Volvic depuis Montville demain",Montville,Volvic,1,none
+004166,"Combien de temps pour aller de Hatrize à Épierre",Hatrize,Épierre,1,none
+005454,"Distance Trois Chênes Dachstein en train",Trois Chênes,Dachstein,1,none
+005867,"liaison ferroviaire evron chevaigne",Évron,Chevaigné,1,all
+004073,"Dernier train de Hoenheim Tram à Chissay-en-Touraine",Hoenheim Tram,Chissay-en-Touraine,1,none
+007151,"mon voyage de onzain à saint-julien",Onzain,Saint-Julien,1,no_caps
+000374,"À quelle heure part le train pour Andorre – l’Hospitalet depuis Montbrison",Montbrison,Andorre – l’Hospitalet,1,none
+002590,"Y a-t-il des trains pour Courthézon depuis Cernay (Haut-Rhin)",Cernay (Haut-Rhin),Courthézon,1,none
+004062,"Je planifie un voyage à Wimille depuis Ennevelin",Ennevelin,Wimille,1,none
+006602,"gare d'arrivée à aigueperse en venant de sainte-anne",Sainte-Anne,Aigueperse,1,no_caps
+007587,"je cherche un moyen d'aller de cambo-les-bains a meaux",Cambo-les-Bains,Meaux,1,all
+000230,"Je vais à Pointe de Grave rendre visite à Thomas depuis Ingrandes-Le Fresne-sur-Loire",Ingrandes-Le Fresne-sur-Loire,Pointe de Grave,1,none
+008925,"remboursement",,,0,no_caps
+000248,"Gare de départ à La Marche pour Suresnes Mont Valérien",La Marche,Suresnes Mont Valérien,1,none
+004243,"Quelle est la meilleure option pour aller à Tourcoing depuis Flez-Cuzy",Flez-Cuzy,Tourcoing,1,none
+004162,"Quel train pour aller de Lothiers à La Valbonne",Lothiers,La Valbonne,1,none
+001405,"Train le moins cher de Voutré à Évron",Voutré,Évron,1,none
+005283,"Je veux un billet de Sainte-Colombe Septveilles pour Nortkerque",Sainte-Colombe Septveilles,Nortkerque,1,none
+007176,"quelle est la durée du trajet pour versailles rive droite depuis saint-marcellin",Saint-Marcellin,Versailles Rive Droite,1,no_caps
+002731,"Mon trajet vers Ruffec depuis Haussmann",Haussmann,Ruffec,1,none
+005150,"Je vais de Montaigu à Pont-de-l'Arche",Montaigu,Pont-de-l'Arche,1,none
+008788,"Où puis-je dormir",,,0,none
+005486,"À quelle heure part le train pour Bugeat depuis Coutras",Coutras,Bugeat,1,none
+001690,"Un billet de Montgeron pour Callac s'il vous plaît",Montgeron,Callac,1,none
+005683,"Je cherche comment me rendre a Sete depuis Montreuil-sur-Therain",Montreuil-sur-Thérain,Sète,1,no_accents
+000459,"Ticket train Tacoignières Quiberon",Tacoignières,Quiberon,1,none
+004188,"Je rends visite à des amis à Corbigny depuis Pont du Garigliano",Pont du Garigliano,Corbigny,1,none
+008078,"information sncf",,,0,no_caps
+006763,"avec mes amis victor et albert, je voudrais aller de sisteron à la fresnais",Sisteron,La Fresnais,1,no_caps
+001885,"Train le plus rapide pour Saint-Omer depuis Frouard",Frouard,Saint-Omer,1,none
+004860,"À quelle heure part le train pour Èze depuis Theillay",Theillay,Èze,1,none
+003035,"Je pars de Pont-de-Veyle vers Vougeot",Pont-de-Veyle,Vougeot,1,none
+008914,"Racontez-moi une histoire",,,0,none
+002846,"Itinéraire le plus rapide pour Sucé-sur-Erdre depuis Montmélian",Montmélian,Sucé-sur-Erdre,1,none
+001597,"Je pense me rendre à Preignac depuis Hagondange",Hagondange,Preignac,1,none
+001095,"Je cherche un moyen d'aller à Allée Royale depuis Vigneux-sur-Seine",Vigneux-sur-Seine,Allée Royale,1,none
+001569,"Quelle est la durée du trajet pour Ham depuis Woippy",Woippy,Ham,1,none
+009342,"je pars à saint-pierre-sur-dives",,,0,no_caps
+001499,"Comment me rendre de Soulac-sur-Mer à Baraqueville Carcenac Peyralès",Soulac-sur-Mer,Baraqueville Carcenac Peyralès,1,none
+000258,"Je voudrais un billet pour Port Boulet depuis Juan les Pins",Juan les Pins,Port Boulet,1,none
+002548,"Je voyage à Couëron depuis Freinville Sevran",Freinville Sevran,Couëron,1,none
+008983,"je cherche un billet",,,0,no_caps
+006981,"Rejoindre Allée de la Tpur Rendez-Vous depuis Lutzelhouse",Lutzelhouse,Allée de la Tour Rendez-Vous,1,typos
+006694,"train le plus rapide pour montluvon depuis gagny",Gagny,Montluçon,1,all
+004756,"Itinéraire Les Perrières Mézidon-Canon",Les Perrières,Mézidon-Canon,1,none
+005014,"Je voyage à Saint-Nabord depuis Sainte-Eulalie",Sainte-Eulalie,Saint-Nabord,1,none
+006976,"quel est le meilleur moyen d'aller de clermont de l'oise à assier",Clermont de l'Oise,Assier,1,no_caps
+002210,"Mon trajet vers Civrieux-d'Azergues depuis Farschviller",Farschviller,Civrieux-d'Azergues,1,none
+008802,"Toùrisme",,,0,typos
+004374,"Je voyage à Miniac-Morvan depuis Souillac",Souillac,Miniac-Morvan,1,none
+009415,"je pars à le pallet",,,0,no_caps
+003021,"Départ prévu de Rives pour Le Theil",Rives,Le Theil,1,none
+005119,"Combien coûte un billet de Fos-sur-Mer à La Brillanne",Fos-sur-Mer,La Brillanne,1,none
+005253,"Prix du billet pour Gadagne depuis Lezennes",Lezennes,Gadagne,1,none
+005897,"combien de trains par jour de la chapelle-sur-loire à montrichard",La Chapelle-sur-Loire,Montrichard,1,no_caps
+001043,"Combien de temps dure le trajet de Hénin-Beaumont à Roeschwoog",Hénin-Beaumont,Roeschwoog,1,none
+004342,"Planifier mon trajet de Villefranche à Beynost",Villefranche,Beynost,1,none
+003289,"Je vais à Châtel-Censoir depuis Senozan la semaine prochaine",Senozan,Châtel-Censoir,1,none
+001264,"Train en provenance de Bengy-sur-Craon vers Jaux",Bengy-sur-Craon,Jaux,1,none
+004386,"Je vais à Cassel depuis Les Boullereaux Champigny",Les Boullereaux Champigny,Cassel,1,none
+002595,"Est-ce possible d'aller de La Rochelle à Fougeray",La Rochelle,Fougeray,1,none
+007192,"ter de chessy à matzenheim",Chessy,Matzenheim,1,no_caps
+006341,"existe-t-il des trains de malâunay a malansac",Malaunay,Malansac,1,all
+006253,"Options de voyage de Saint-Ouen-l'Aumone a Le Bouscat",Saint-Ouen-l'Aumône,Le Bouscat,1,no_accents
+003593,"Comment voyager de Gazeran à Tessonnières",Gazeran,Tessonnières,1,none
+001718,"Je vais de Breteuil à Voves la semaine prochaine",Breteuil,Voves,1,none
+002578,"Mon trajet vers Le Theil-de-Bretagne depuis Viaduc Sainte-Marie",Viaduc Sainte-Marie,Le Theil-de-Bretagne,1,none
+002699,"Voyage en train pour Nointel depuis Cattenières",Cattenières,Nointel,1,none
+006776,"je me rends a vanves depuis lamagistere",Lamagistère,Vanves,1,all
+006972,"Combien de traims par jour de Vaudagne à Caen",Vaudagne,Caen,1,typos
+002255,"Je souhaite un billet pour Marcelcave depuis Villers-sur-Mer",Villers-sur-Mer,Marcelcave,1,none
+009808,"Je veux aller à Chantenay",,,0,typos
+000699,"Possibilités pour aller de Tullins Fures à Pont-d'Ain",Tullins Fures,Pont-d'Ain,1,none
+005749,"comment aller a saint-omer-en-chaussee depuis vienne",Vienne,Saint-Omer-en-Chaussée,1,all
+006489,"combien de temps faut-il pour aller de laval-de-cère à haussmann",Laval-de-Cère,Haussmann,1,no_caps
+008092,"billèt",,,0,all
+001161,"Moyen le plus rapide d'aller de Saint-Martin-d'Oney à Le Fauga",Saint-Martin-d'Oney,Le Fauga,1,none
+006018,"J'organise un deplacement de Antheor Cap Roux a Sees",Anthéor Cap Roux,Sées,1,no_accents
+002213,"Comment me rendre de Saint-Marcel en Dombes à Villepreux",Saint-Marcel en Dombes,Villepreux,1,none
+002549,"Avec Victor et Albert, je veux aller de L'Hôpital-du-Grosbois à La Méaugon",L'Hôpital-du-Grosbois,La Méaugon,1,none
+005007,"Il faut que j'arrive à Saint-Joseph le Castellas depuis Saint-Avold",Saint-Avold,Saint-Joseph le Castellas,1,none
+005861,"j'organise un déplacement de uchaud à virieu sur bourbre",Uchaud,Virieu sur Bourbre,1,no_caps
+004677,"Comment voyager à Bueil depuis Sainte-Pazanne",Sainte-Pazanne,Bueil,1,none
+005089,"Est-ce possible d'aller à Aulnoye-Aymeries depuis Saint-Priest",Saint-Priest,Aulnoye-Aymeries,1,none
+006263,"quelle gare a belfort - montbeliard en venant de monistrol-d'allier",Monistrol-d'Allier,Belfort - Montbéliard,1,all
+005473,"Premier départ de Arvant pour Sainte-Cécile-d'Andorge",Arvant,Sainte-Cécile-d'Andorge,1,none
+002562,"Partir de Coat Guégan pour aller à Caudry",Coat Guégan,Caudry,1,none
+005615,"Est-ce possible d'aller à Homécourt depuis Serres",Serres,Homécourt,1,typos
+000891,"De Mourmelon-le-Petit en allant vers Moirans La Galifette",Mourmelon-le-Petit,Moirans La Galifette,1,none
+008888,"Conseillez-moi",,,0,none
+008659,"discussion",,,0,no_caps
+001014,"À quelle heure y a-t-il des trains de Voutré à Maintenon",Voutré,Maintenon,1,none
+000983,"Fréquence des trains de La Bonneville-sur-Iton à Louroux-de-Bouble",La Bonneville-sur-Iton,Louroux-de-Bouble,1,none
+009017,"Je veux aller à Creil",,,0,none
+006349,"Pour voyager à Mortcerf je parrs de Givors",Givors,Mortcerf,1,typos
+002589,"Train SNCF de Le Poirier Université à Seclin",Le Poirier Université,Seclin,1,none
+008936,"annulation",,,0,all
+005487,"Je cherche un billet de Joigny-sur-Meuse à Bourgtheroulde",Joigny-sur-Meuse,Bourgtheroulde,1,none
+002176,"Réserver un train de Cernay (Val-d'Oise) à Enghien-les-Bains",Cernay (Val-d'Oise),Enghien-les-Bains,1,none
+004592,"Se rendre à L'Abbaye depuis Is-sur-Tille en train",Is-sur-Tille,L'Abbaye,1,none
+001640,"Je dois être à Caudrot en venant de Rougemont Chanteloup",Rougemont Chanteloup,Caudrot,1,none
+006688,"je veux aller à schwindratzheim depuis chapeauroux",Chapeauroux,Schwindratzheim,1,no_caps
+002995,"Je pense me rendre à Irigny Yvours depuis Vignory",Vignory,Irigny Yvours,1,none
+006178,"se rendre de combourg à saint-laurent-en-grandvaux en train",Combourg,Saint-Laurent-en-Grandvaux,1,no_caps
+009012,"Je pars a Breuil",,,0,no_accents
+007862,"j'envisage de partir de clermont la rotonde vers valence d'agen",Clermont La Rotonde,Valence d'Agen,1,all
+005358,"Itinéraire Toulon Sainte-Musse Sainte-Colombe",Toulon Sainte-Musse,Sainte-Colombe,1,none
+003586,"Connexion ferroviaire Messein Culmont",Messein,Culmont,1,none
+007598,"Existe-t-il dès trains pour Saint-Ouen-l'Aumône Liesse depuis Pontrieux Halte",Pontrieux Halte,Saint-Ouen-l'Aumône Liesse,1,typos
+009901,"Directïon Lure",,,0,typos
+003473,"Options de voyage pour Sainte-Anne depuis Meyrargues",Meyrargues,Sainte-Anne,1,none
+008430,"Peu importe",,,0,none
+005299,"Pour me rendre à Loison-sous-Lens je pars de Thiaville-sur-Meurthe",Thiaville-sur-Meurthe,Loison-sous-Lens,1,none
+001344,"Un billet de Chamonix Aiguille du Midi pour Munchhausen s'il vous plaît",Chamonix Aiguille du Midi,Munchhausen,1,none
+002170,"Partir de La Taye en direction de Jouy",La Taye,Jouy,1,none
+002534,"Dernier train de La Crèche à Villefranche-de-Lauragais",La Crèche,Villefranche-de-Lauragais,1,none
+008871,"Pâs cher",,,0,typos
+000618,"Départ de Chantilly arrivée à Francheville",Chantilly,Francheville,1,none
+009390,"Je cherche Simiane-Collongue",,,0,no_accents
+009337,"billet pour andrésy",,,0,no_caps
+007137,"Je vais à Saint-Jory depuis Montpaon",Montpaon,Saint-Jory,1,typos
+002954,"Je veux un billet de Besançon Viotte pour Chedde",Besançon Viotte,Chedde,1,none
+008056,"au revoir",,,0,all
+008590,"ou puis-je dormir",,,0,all
+008940,"Aidez-moi s'il vous plaît",,,0,none
+001671,"Je cherche un train de Saint-Avre à Pierrelaye",Saint-Avre,Pierrelaye,1,none
+004777,"Train SNCF pour Nouan-le-Fuzelier depuis Pas des Lanciers",Pas des Lanciers,Nouan-le-Fuzelier,1,none
+005322,"Je pars de Thann pour Lathus-Saint-Rémy",Thann,Lathus-Saint-Rémy,1,none
+003294,"Pour voyager à Neufchâtel-Hardelot je pars de Mazingarbe",Mazingarbe,Neufchâtel-Hardelot,1,none
+006038,"trajet en train de nôisy-le-sec a aguilcourt",Noisy-le-Sec,Aguilcourt,1,all
+009568,"Direction La Fontaine",,,0,none
+000840,"Comment voyager à Batz-sur-Mer depuis Éragny",Éragny,Batz-sur-Mer,1,none
+004005,"De Bouchain jusqu'à Saint-Joseph le Castellas",Bouchain,Saint-Joseph le Castellas,1,none
+000095,"Options de voyage de Saint-Hilaire à Coursan",Saint-Hilaire,Coursan,1,none
+003107,"Train direct pour Saint-Jean-Pied-de-Port depuis Avenue Foch",Avenue Foch,Saint-Jean-Pied-de-Port,1,none
+000228,"Mon voyage vers La Défense depuis Sérézin-du-Rhône",Sérézin-du-Rhône,La Défense,1,none
+001127,"Je prévois d'aller de Vertou à Villers-Saint-Sépulcre",Vertou,Villers-Saint-Sépulcre,1,none
+005244,"Comment rejoindre Frépillon en partant de Montry",Montry,Frépillon,1,none
+000222,"Trajet planifié de Bois-Colombes à Rouffach",Bois-Colombes,Rouffach,1,none
+007381,"horaires des trains de saint-amand-longpré à égletons",Saint-Amand-Longpré,Égletons,1,no_caps
+007538,"Organiser mon voyage de Cuinchy a Villepinte",Cuinchy,Villepinte,1,no_accents
+006849,"Changement de train de Walbach a La Plaine Stade de France",Walbach,La Plaine Stade de France,1,no_accents
+004849,"Connexion ferroviaire Le Pallet Vaucelles",Le Pallet,Vaucelles,1,none
+000931,"Je souhaite aller à Cassel depuis Pringy",Pringy,Cassel,1,none
+000545,"Je planifie un voyage de Herny à Miramas",Herny,Miramas,1,none
+005219,"À quelle heure part le train de Gaillon à Ourscamp",Gaillon,Ourscamp,1,none
+000895,"Je vais travailler à Colmar Mésanges en partant de Renescure",Renescure,Colmar Mésanges,1,none
+002113,"Mon voyage vers Bretigny depuis Châteaudun",Châteaudun,Bretigny,1,none
+008002,"remboursement",,,0,no_caps
+006731,"trrajet chouzy-sur-cisse louveciennes",Chouzy-sur-Cisse,Louveciennes,1,all
+000599,"Comment partir de Herrlisheim à Villetaneuse Université",Herrlisheim,Villetaneuse Université,1,none
+001012,"Je pense me rendre à Chissay-en-Touraine depuis Fresnoy-le-Grand",Fresnoy-le-Grand,Chissay-en-Touraine,1,none
+001684,"Mon trajet de Mesvres à Fontenay-le-Fleury",Mesvres,Fontenay-le-Fleury,1,none
+009229,"Je pars à Villeneuve-le-Roi",,,0,none
+005504,"Alternatives pour aller de Belvezet à Montbartier",Belvezet,Montbartier,1,none
+005320,"Nombre de trains quotidiens de Champigneulles à Mézidon-Canon",Champigneulles,Mézidon-Canon,1,none
+007171,"Train le moins cher de Hesdin a Longjumeau",Hesdin,Longjumeau,1,no_accents
+000749,"Informations train Herrlisheim-près-Colmar Beynes",Herrlisheim-près-Colmar,Beynes,1,none
+008792,"Conseillez-moi",,,0,no_accents
+001132,"Puis-je aller à Balagny depuis Chaponval",Chaponval,Balagny,1,none
+003113,"Aller de Fourqueux à Brélidy en train",Fourqueux,Brélidy,1,none
+001721,"Je recherche un train pour Saint-Gaudens depuis Chindrieux",Chindrieux,Saint-Gaudens,1,none
+002709,"Pour me rendre à Igney je pars de Vis à Marles",Vis à Marles,Igney,1,none
+005643,"Train le plus rapide de Maizieres-les-Metz a Cadaujac",Maizières-lès-Metz,Cadaujac,1,no_accents
+008528,"Internet",,,0,no_accents
+006505,"Train de nuit de Le Pénity à Jaunay-Clan",Le Pénity,Jaunay-Clan,1,typos
+006657,"Mon deplacement de Le Rouget a Biache-Saint-Vaast",Le Rouget,Biache-Saint-Vaast,1,no_accents
+000233,"Transport ferroviaire de Gazinet Cestas à Luxeuil-les-Bains",Gazinet Cestas,Luxeuil-les-Bains,1,none
+002425,"Trajet Clerval Gujan-Mestras",Clerval,Gujan-Mestras,1,none
+003843,"Combien de temps pour aller à Avignon depuis Beauvoisin",Beauvoisin,Avignon,1,none
+005593,"Horaires des trains de Lille à Couëron",Lille,Couëron,1,none
+006604,"Comment voyager a Rosny Bois Perrier depuis Tricot",Tricot,Rosny Bois Perrier,1,no_accents
+003124,"Je me rends de Montpaon à Vosves",Montpaon,Vosves,1,none
+007277,"Possibilites pour aller de Chemin d'Antony a Freteval",Chemin d'Antony,Fréteval,1,no_accents
+002901,"Besoin de me rendre à Brunoy depuis Feuquières",Feuquières,Brunoy,1,none
+001267,"Départ prévu de Plénée-Jugon pour Rosult",Plénée-Jugon,Rosult,1,none
+006905,"Trajet optimal de Génelard à Saint-Gildas-des-Bois",Génelard,Saint-Gildas-des-Bois,1,typos
+005971,"depuis sablé-sur-sarthe pour étaples",Sablé-sur-Sarthe,Étaples,1,no_caps
+009491,"Je cherche Thionville",,,0,typos
+002219,"Nombre de trains quotidiens pour Condé-sur-Huisne depuis Saint-Laurent-du-Var",Saint-Laurent-du-Var,Condé-sur-Huisne,1,none
+003771,"Itinéraire le plus rapide pour Saint-Étienne Le Clapier depuis Hautmont",Hautmont,Saint-Étienne Le Clapier,1,none
+006218,"Informations train Rœux Le Pont-de-Claix",Rœux,Le Pont-de-Claix,1,typos
+007402,"combien coute un billet pour mauzac-et-grand-castang depuis nuits sous ravieres",Nuits sous Ravières,Mauzac-et-Grand-Castang,1,all
+008550,"au revoir",,,0,all
+002222,"Je voyage de Pont-Sainte-Maxence à Vallon-en-Sully",Pont-Sainte-Maxence,Vallon-en-Sully,1,none
+002014,"De Pouzauges vers Couilly",Pouzauges,Couilly,1,none
+009809,"Comment aller à Saint-Mammès",,,0,typos
+000466,"Tarif train Chenonceaux Messac",Chenonceaux,Messac,1,none
+009633,"direction goxwiller",,,0,no_caps
+006692,"quel train pour aller à la taye depuis balagny",Balagny,La Taye,1,no_caps
+007966,"je souhaite aller de sénas à strazeele",Sénas,Strazeele,1,no_caps
+000661,"Je cherche un trajet agréable de Le Dorat à Rives",Le Dorat,Rives,1,none
+009727,"je veux aller a walheim",,,0,all
+003009,"Trajet ferroviaire Villefranche-de-Rouergue Solignac",Villefranche-de-Rouergue,Solignac,1,none
+003799,"Je souhaite aller de Beauvais à L'Isle-sur-le-Doubs",Beauvais,L'Isle-sur-le-Doubs,1,none
+001361,"Moyen le plus rapide d'aller de Condé-sur-Huisne à Brunoy",Condé-sur-Huisne,Brunoy,1,none
+001022,"Je cherche comment aller à Mézériat depuis Changis",Changis,Mézériat,1,none
+006449,"je veux voyager confortablement de lannion a savénay",Lannion,Savenay,1,all
+004179,"Quitter Bouaye pour Les Mureaux",Bouaye,Les Mureaux,1,none
+000794,"Trajet ferroviaire Nuits-Saint-Georges Hellemmes",Nuits-Saint-Georges,Hellemmes,1,none
+009249,"Je veux aller à Pont de Lignon",,,0,none
+006682,"aller a bourron-marrlotte depuis saint-leon-sur-l'isle en train",Saint-Léon-sur-l'Isle,Bourron-Marlotte,1,all
+003105,"Je pars de La Grave d'Ambarès pour Coron de Méricourt",La Grave d'Ambarès,Coron de Méricourt,1,none
+008922,"programme",,,0,no_caps
+002927,"Mon trajet de Artix à Sévérac",Artix,Sévérac,1,none
+009794,"je pars à vallon-en-sully",,,0,no_caps
+002166,"Prix du billet pour Saint-Ouen-l'Aumône Quartier de l'Église depuis Le Plessis Chenet",Le Plessis Chenet,Saint-Ouen-l'Aumône Quartier de l'Église,1,none
+006669,"je vais à saint-marcel depuis bretteville la semaine prochaine",Bretteville,Saint-Marcel,1,no_caps
+000686,"Possibilités pour aller à Saint-Jean-Pied-de-Port depuis Réding",Réding,Saint-Jean-Pied-de-Port,1,none
+008511,"escapade",,,0,no_caps
+001114,"Besoin de me rendre à Paris depuis Gallieni Cancéropôle",Gallieni Cancéropôle,Paris,1,none
+002008,"Possibilités pour aller à Les Deux Jumeaux depuis Saint-Pierre-des-Corps",Saint-Pierre-des-Corps,Les Deux Jumeaux,1,none
+009376,"je pars a gresswiller",,,0,all
+008019,"C'est complique",,,0,no_accents
+003490,"Je pars de Luzenac pour Graffenstaden",Luzenac,Graffenstaden,1,none
+008227,"annulation",,,0,no_caps
+000764,"Organiser mon voyage de Chamousset à Fumay",Chamousset,Fumay,1,none
+000485,"Prix du billet de Thézy-Glimont à Cormery",Thézy-Glimont,Cormery,1,none
+009234,"je cherche la ferté-saint-aubin",,,0,no_caps
+005572,"Je vais à Guimiliau rendre visite à Camille depuis Isles",Isles,Guimiliau,1,none
+007659,"trajet optimal de la rochelle a oszes",La Rochelle,Ossès,1,all
+007612,"meilleur train de moulin galant a longecourt-en-plaine",Moulin Galant,Longecourt-en-Plaine,1,all
+000863,"J'aimerais un billet de Halsou à Garges",Halsou,Garges,1,none
+000993,"De Morvillars vers Berthelming",Morvillars,Berthelming,1,none
+004321,"Besoin d'un train de Douai à Assat",Douai,Assat,1,none
+007005,"Je voudrais un billet pour Flez-Cuzy depuis Niçe",Nice,Flez-Cuzy,1,typos
+002315,"Je pense aller de La Mothe-Achard à Belle-Isle",La Mothe-Achard,Belle-Isle,1,none
+009370,"comment aller à saint-pierre-le-moûtier",,,0,no_caps
+003827,"Combien de temps pour aller de Cergy le Haut à Huriel",Cergy le Haut,Huriel,1,none
+002324,"Je veux aller à Rilly-la-Montagne voir mon ami Lourdes en partant de Compans",Compans,Rilly-la-Montagne,1,none
+001318,"Plus court chemin de Vierzon Forges à Bergerac",Vierzon Forges,Bergerac,1,none
+004700,"Je veux prendre le train pour Luzarches depuis Golfe Juan Vallauris",Golfe Juan Vallauris,Luzarches,1,none
+006894,"Train Serifontaine Martres-Tolosane",Sérifontaine,Martres-Tolosane,1,no_accents
+003310,"Train du matin de La Guierche à Byans-sur-Doubs",La Guierche,Byans-sur-Doubs,1,none
+002140,"Je recherche un train pour Boulouris sur Mer depuis Roubaix",Roubaix,Boulouris sur Mer,1,none
+001170,"Info trajet Bonnières-sur-Seine Massérac",Bonnières-sur-Seine,Massérac,1,none
+004698,"Train direct de Frasne à Le Bosquet",Frasne,Le Bosquet,1,none
+004833,"Distance Savigny-le-Temple Saint-Cyr-en-Val La Source en train",Savigny-le-Temple,Saint-Cyr-en-Val La Source,1,none
+007648,"comment partir à lamanon depuis les yvris noisy-le-grand",Les Yvris Noisy-le-Grand,Lamanon,1,no_caps
+004098,"Besoin d'aller de Cercottes à Bourg-Bruche",Cercottes,Bourg-Bruche,1,none
+006068,"Je pars en vacances a Dole depuis Hazebrouck",Hazebrouck,Dole,1,no_accents
+007196,"trajet planifié de chenonceaux à saint-gratien",Chenonceaux,Saint-Gratien,1,no_caps
+004873,"Gare de départ à Nuits-Saint-Georges pour Mouy",Nuits-Saint-Georges,Mouy,1,none
+008513,"lorem ipsum dolor sit amet",,,0,no_caps
+003624,"Distance L'Herbergement Pont-à-Mousson en train",L'Herbergement,Pont-à-Mousson,1,none
+008194,"Aidez-moi s'il vous plaît",,,0,typos
+006577,"prix du train de bertry à paray-le-monial",Bertry,Paray-le-Monial,1,no_caps
+000829,"Quitter Colmar Mésanges pour Annecy",Colmar Mésanges,Annecy,1,none
+004206,"Je compte aller à Don depuis Chamonix Aiguille du Midi",Chamonix Aiguille du Midi,Don,1,none
+001865,"Possibilités pour aller de Noizay à Chevilly",Noizay,Chevilly,1,none
+006538,"Trajet en train pour Neufchatel-Hardelot depuis Montferrand",Montferrand,Neufchâtel-Hardelot,1,no_accents
+002137,"Horaire train Saverdun Beaumont-le-Roger",Saverdun,Beaumont-le-Roger,1,none
+000468,"Besoin d'un train pour Montfavet depuis Bonneval",Bonneval,Montfavet,1,none
+006356,"se rendre de bourgneuf-en-retz à margaux en train",Bourgneuf-en-Retz,Margaux,1,no_caps
+005236,"J'aimerais aller de Verneuil-sur-Avre à Vauvert",Verneuil-sur-Avre,Vauvert,1,none
+001752,"Billet train La Ferté-Alais Chaugey",La Ferté-Alais,Chaugey,1,none
+006184,"J'organise un déplacement à La Croix de Méan depuis Domfront-en-Champagne",Domfront-en-Champagne,La Croix de Méan,1,typos
+009858,"Train ppur Pont-l'Évêque",,,0,typos
+005565,"Je rends visite à des amis à Blainville depuis Prin-Deyrançon",Prin-Deyrançon,Blainville,1,none
+006643,"Je cherche un moyen d'aller a Capvern depuis Le Meridien La Ferriere",Le Méridien La Ferrière,Capvern,1,no_accents
+006647,"À quelle heure y a-t-il des trains de Ouges à Penne-d'Agenais",Ouges,Penne-d'Agenais,1,typos
+004922,"Réservation train Villaines-sous-Bois Varetz",Villaines-sous-Bois,Varetz,1,none
+002101,"Je souhaite un billet pour Saint-Yrieix-la-Perche depuis Ablon-sur-Seine",Ablon-sur-Seine,Saint-Yrieix-la-Perche,1,none
+007309,"Un billet de Wambaix a Niversac s'il vous plait",Wambaix,Niversac,1,no_accents
+008090,"Emmenez-moi loin d'ici",,,0,none
+003956,"Nombre de trains quotidiens pour Sainte-Geneviève-des-Bois depuis Chanac",Chanac,Sainte-Geneviève-des-Bois,1,none
+007167,"Je souhaite un billet de Saint-Amand-Montrond a Martigne-Ferchaud",Saint-Amand-Montrond,Martigné-Ferchaud,1,no_accents
+008224,"peu importe",,,0,no_caps
+004640,"Besoin d'un train pour Civrieux-d'Azergues depuis Villiers-le-Bel",Villiers-le-Bel,Civrieux-d'Azergues,1,none
+009077,"billet pour marcelcave",,,0,no_caps
+009999,"Comment aller à Bellevigny",,,0,typos
+003467,"Gare de départ à Mâcon pour Saint-Denis-de-Pile",Mâcon,Saint-Denis-de-Pile,1,none
+009385,"Train pour Gémelard",,,0,typos
+008736,"sorrtie",,,0,all
+006883,"De Rosheim jusqu'à Blainville",Rosheim,Blainville,1,typos
+002523,"Je cherche comment aller de La Grave d'Ambarès à Blanzy",La Grave d'Ambarès,Blanzy,1,none
+008346,"merci beaucoup",,,0,no_caps
+002002,"Train direct de Val-de-Reuil à Moyeuvre-Grande",Val-de-Reuil,Moyeuvre-Grande,1,none
+003798,"Réserver un train pour Saint-Lothain depuis Maroeuil",Maroeuil,Saint-Lothain,1,none
+000239,"Comment me rendre à Anthéor Cap Roux depuis Ouges rapidement",Ouges,Anthéor Cap Roux,1,none
+006183,"De Meaux pour Hautmont",Meaux,Hautmont,1,typos
+006438,"Premier train pour Culmont depuis Bornel",Bornel,Culmont,1,no_accents
+008894,"balâde",,,0,all
+008523,"Voyage",,,0,no_accents
+005404,"Quelle solution pour aller à Podensac depuis La Rivière-Drugeon",La Rivière-Drugeon,Podensac,1,none
+002337,"Je prévois d'aller de Lacapelle-Viescamp à Bas",Lacapelle-Viescamp,Bas,1,none
+005677,"réserver un train de vesoul à anor",Vesoul,Anor,1,no_caps
+000386,"De Mommenheim vers Peltre",Mommenheim,Peltre,1,none
+006362,"options de voyage de bîdos a nice riquier",Bidos,Nice Riquier,1,all
+007882,"Prix du billet pour Chalon-sur-Saone depuis Talence Medoquine",Talence Médoquine,Chalon-sur-Saône,1,no_accents
+002674,"Quelle solution pour aller de Pontrieux à La Défense",Pontrieux,La Défense,1,none
+001287,"J'aimerais aller de Saillat à Ytrac",Saillat,Ytrac,1,none
+001985,"Informations train Avignon Buno",Avignon,Buno,1,none
+001892,"Comment partir de Mommenheim à Wingen-sur-Moder",Mommenheim,Wingen-sur-Moder,1,none
+008384,"Train",,,0,no_accents
+006379,"Voyage en train ppur Roanne depuis Vitry-le-François",Vitry-le-François,Roanne,1,typos
+003820,"Alternatives pour aller de Castelsarrasin à Chevaigné",Castelsarrasin,Chevaigné,1,none
+003795,"Un billet de Alès pour Chézy-sur-Marne s'il vous plaît",Alès,Chézy-sur-Marne,1,none
+004114,"J'organise un déplacement à Bourges depuis Viry-Châtillon",Viry-Châtillon,Bourges,1,none
+000963,"De Scherwiller pour Meximieux",Scherwiller,Meximieux,1,none
+000129,"Je souhaite un billet de Machecoul à Garchizy",Machecoul,Garchizy,1,none
+008495,"qui est le président",,,0,no_caps
+009131,"je pars a belfort - montbeliard",,,0,all
+000674,"Alternatives pour aller de Pamiers à Saint-Pierre-des-Corps",Pamiers,Saint-Pierre-des-Corps,1,none
+003851,"Je voudrais aller de Buzy en Béarn à Epfig",Buzy en Béarn,Epfig,1,none
+009237,"je veux allér a valence d'agen",,,0,all
+004495,"Je cherche comment aller à Leforest depuis Lizy-sur-Ourcq",Lizy-sur-Ourcq,Leforest,1,none
+004612,"Comment puis-je aller de Royat à Prouvy",Royat,Prouvy,1,none
+002120,"J'aimerais aller de Septèmes-les-Vallons à Roanne",Septèmes-les-Vallons,Roanne,1,none
+005700,"train de nuit de la ferte-imbault a crrest",La Ferté-Imbault,Crest,1,all
+008465,"je suis perdu aidez-moi",,,0,no_caps
+004077,"Des trains circulent-ils entre Azerailles et Val-de-Vesle",Azerailles,Val-de-Vesle,1,none
+007875,"Alternatives pour aller a Thouare-sur-Loire depuis Chagny",Chagny,Thouaré-sur-Loire,1,no_accents
+007760,"Je dois me rendre de Vielmur-sur-Agout à Anché demaun",Vielmur-sur-Agout,Anché,1,typos
+006748,"train a destination de sisteron en provenance de saint-michel",Saint-Michel,Sisteron,1,all
+002463,"Des trains circulent-ils entre Montluçon et Suèvres",Montluçon,Suèvres,1,none
+002395,"Moyen le plus rapide d'aller de Blangy-sur-Ternoise à Thiennes",Blangy-sur-Ternoise,Thiennes,1,none
+006305,"arriver à farbus en partant de dunkerque",Dunkerque,Farbus,1,no_caps
+001033,"Partir de Brignais pour aller à Cannes La Bocca",Brignais,Cannes La Bocca,1,none
+003551,"Rejoindre Brest depuis Milhaud",Milhaud,Brest,1,none
+007864,"combien de trains par jour pour bourg-en-bresse drpuis rocamadour",Rocamadour,Bourg-en-Bresse,1,all
+001221,"Mon déplacement vers La Brillanne depuis Poissy",Poissy,La Brillanne,1,none
+002240,"J'aimerais aller de Drap à Broye",Drap,Broye,1,none
+007791,"Comment voyager de Plechatel a Tergnier",Pléchâtel,Tergnier,1,no_accents
+002107,"Prix du billet de Pontchâteau à Cinq-Mars-la-Pile",Pontchâteau,Cinq-Mars-la-Pile,1,none
+003428,"Voyager à Chambourg-sur-Indre depuis La Roche-Maurice en train",La Roche-Maurice,Chambourg-sur-Indre,1,none
+004275,"Je cherche un train pour Fors depuis Damiatte",Damiatte,Fors,1,none
+000671,"Trajet ferroviaire Beaugency Sarreguemines",Beaugency,Sarreguemines,1,none
+008472,"Quelle est la météo aujourd'hui",,,0,typos
+009236,"Je veux aller à Seltz",,,0,none
+003503,"Je vais à Montbazon depuis Dorlisheim la semaine prochaine",Dorlisheim,Montbazon,1,none
+004522,"Comment puis-je aller à Véretz depuis Pléchâtel",Pléchâtel,Véretz,1,none
+002545,"Je dois aller à Le Havre depuis Issoire",Issoire,Le Havre,1,none
+005686,"Réserver un train pour Selles-sur-Cher dèpuis Chemilly",Chemilly,Selles-sur-Cher,1,typos
+007804,"combien de temps faut-il poûr aller de persan a fourmies",Persan,Fourmies,1,all
+008364,"n'importe où",,,0,no_caps
+007273,"De Guéthary jusqu'à Jonzac",Guéthary,Jonzac,1,typos
+007722,"je souhaite prendre le train de saint-rambert-d'albon à ondres",Saint-Rambert-d'Albon,Ondres,1,no_caps
+000777,"J'envisage de partir de Maule vers Meulan",Maule,Meulan,1,none
+002290,"Quelle solution pour aller à Caffiers depuis Port-la-Nouvelle",Port-la-Nouvelle,Caffiers,1,none
+007730,"Comment partir de Sauveterre-la-Lémance à Le Bourget",Sauveterre-la-Lémance,Le Bourget,1,typos
+007312,"Depuîs Saint-Chély-d'Apcher vers La Ricamarie",Saint-Chély-d'Apcher,La Ricamarie,1,typos
+009523,"comment aller a mervans",,,0,all
+005676,"se rendre à darsac depuis lezoux en train",Lezoux,Darsac,1,no_caps
+004403,"Train partant de Santenay les Bains pour Cires-lès-Mello",Santenay les Bains,Cires-lès-Mello,1,none
+009774,"comment aller a fontainebleau",,,0,all
+008272,"Eszai",,,0,typos
+003007,"Je planifie un voyage de Saint-Florent-sur-Cher à Prouvy",Saint-Florent-sur-Cher,Prouvy,1,none
+003634,"Un billet pour Saint-Étienne Carnot depuis Is-sur-Tille s'il vous plaît",Is-sur-Tille,Saint-Étienne Carnot,1,none
+005637,"Je vais de Thomery à Èze",Thomery,Èze,1,typos
+000866,"Je me rends à Le Pouliguen depuis Drap",Drap,Le Pouliguen,1,none
+009154,"Train pour Jonzac",,,0,none
+008487,"Programme",,,0,typos
+001424,"Options de voyage pour Sermizelles depuis Donzère",Donzère,Sermizelles,1,none
+006409,"Train direct pour Croix du Prince depuis Clermont La Rotonde",Clermont La Rotonde,Croix du Prince,1,no_accents
+001023,"Itinéraire Port Boulet Bollwiller",Port Boulet,Bollwiller,1,none
+000558,"Je vais de Vias à Saint-André-le-Gaz",Vias,Saint-André-le-Gaz,1,none
+006225,"Voyage de Chissay-en-Touraine vers Castelnaudary prévu",Chissay-en-Touraine,Castelnaudary,1,typos
+004051,"Je veux prendre le train de Le Bugue à Saint-Quentin-Fallavier",Le Bugue,Saint-Quentin-Fallavier,1,none
+002543,"Je souhaite prendre le train de Montréjeau à Hoerdt",Montréjeau,Hoerdt,1,none
+005068,"De Mesvres vers Pont-l'Évêque",Mesvres,Pont-l'Évêque,1,none
+006194,"train de l'apres-midi de chantonnay a ambôise",Chantonnay,Amboise,1,all
+009739,"Comment aller à Souppes",,,0,none
+009188,"Train pour Nouvion-sur-Meuse",,,0,none
+002272,"De Peyrilhac vers Flez-Cuzy",Peyrilhac,Flez-Cuzy,1,none
+007583,"un billlet de becon les bruyeres a evron s'il vous plait",Bécon les Bruyères,Évron,1,all
+000075,"À quelle heure y a-t-il des trains pour Niederbronn-les-Bains au départ de Weyersheim",Weyersheim,Niederbronn-les-Bains,1,none
+005457,"Train SNCF pour Servon-sur-Vilaine depuis Nort-sur-Erdre",Nort-sur-Erdre,Servon-sur-Vilaine,1,none
+005564,"Comment voyager de Créteil Pompadour à Ax-les-Thermes",Créteil Pompadour,Ax-les-Thermes,1,none
+001146,"Train du matin de Saint-Michel-sur-Orge à Puget-Ville",Saint-Michel-sur-Orge,Puget-Ville,1,none
+006387,"un billet de assat à cordemais s'il vous plaît",Assat,Cordemais,1,no_caps
+003732,"Quel train pour aller à Arleux depuis Reichshoffen",Reichshoffen,Arleux,1,none
+000318,"TGV de Stains La Cerisaie T11 à Servoz",Stains La Cerisaie T11,Servoz,1,none
+006065,"de morre en allant vers meudon",Morre,Meudon,1,no_caps
+008709,"Conseiilez-moi",,,0,typos
+007578,"Besoin de me rendre a Don depuis Suevres",Suèvres,Don,1,no_accents
+006245,"Trajet en train pour Chamelet drpuis Pont-de-l'Arche",Pont-de-l'Arche,Chamelet,1,typos
+009040,"train pour dirinon",,,0,no_caps
+008375,"je cherche un billet",,,0,no_caps
+008257,"C'est compliqué",,,0,typos
+009104,"bullet pour staffelfelden",,,0,all
+007353,"Quel train pour aller a Gourdon depuis Watten",Watten,Gourdon,1,no_accents
+005864,"traïn a destination de morteau en provenance de villeneuve-sur-yonne",Villeneuve-sur-Yonne,Morteau,1,all
+005279,"Je veux un billet de Walbach pour Bibliothèque François Mitterrand",Walbach,Bibliothèque François Mitterrand,1,none
+001350,"Avec mes amis Camille et Victor, je voudrais aller de Mutzig à Cassis",Mutzig,Cassis,1,none
+007183,"Je dois aller a Le Plessis-Belleville depuis Appilly aujourd'hui",Appilly,Le Plessis-Belleville,1,no_accents
+007596,"je cherche un trajet agreable de meriel a neussargues",Mériel,Neussargues,1,all
+004816,"Renseignements train Héricourt Éguzon-Chantôme",Héricourt,Éguzon-Chantôme,1,none
+008886,"Où que ce soit",,,0,typos
+007964,"voyager a mezidon-canon depûis toulon sainte-musse en train",Toulon Sainte-Musse,Mézidon-Canon,1,all
+004408,"Je veux aller de Wavrin à Commentry",Wavrin,Commentry,1,none
+004306,"Meilleur train pour Agonac depuis Dardilly Les Mouilles",Dardilly Les Mouilles,Agonac,1,none
+007165,"prix du train pour artix depuis saint-maixent-l'école",Saint-Maixent-L'École,Artix,1,no_caps
+004124,"Planifier mon trajet de Morières-lès-Avignon à Malaunay",Morières-lès-Avignon,Malaunay,1,none
+007928,"train direct pour neuvillle universite depuis feyzin",Feyzin,Neuville Université,1,all
+005723,"horaires des trains pour givors depuis ranspach",Ranspach,Givors,1,no_caps
+003834,"Mon voyage de Ruffey-lès-Echirey à Lexos",Ruffey-lès-Echirey,Lexos,1,none
+009841,"Comment aller à Le Lioran",,,0,typos
+003385,"Tarif train Boucoiran-et-Nozières Marles-en-Brie",Boucoiran-et-Nozières,Marles-en-Brie,1,none
+005551,"Je recherche un train de Nozières à Quincieux",Nozières,Quincieux,1,none
+004862,"Je cherche un moyen d'aller de Saint-Jean-de-Losne à Lussac-les-Châteaux",Saint-Jean-de-Losne,Lussac-les-Châteaux,1,none
+008890,"Super merci",,,0,no_accents
+004229,"Je pars pour Les Vallées depuis Matzenheim ce soir",Matzenheim,Les Vallées,1,none
+007524,"avec mes collègues paul et albert, je pars de mennecy pour russ hersbach",Mennecy,Russ Hersbach,1,no_caps
+007693,"Je dois être à Toury en vemant de Bagnols-sur-Cèze",Bagnols-sur-Cèze,Toury,1,typos
+006217,"Depart prevu de Bons-en-Chablais pour Plaisir",Bons-en-Chablais,Plaisir,1,no_accents
+003688,"Mon voyage vers La Taye depuis Vierzon",Vierzon,La Taye,1,none
+000296,"Trajet ferroviaire Saint-Pierre-en-Faucigny Avoudrey",Saint-Pierre-en-Faucigny,Avoudrey,1,none
+006959,"Je planifie un voyâge de Longueil-Sainte-Marie à Bertrichamps",Longueil-Sainte-Marie,Bertrichamps,1,typos
+006221,"A quelle heure y a-t-il des trains pour Breval au depart de La Ricamarie",La Ricamarie,Bréval,1,no_accents
+007676,"Kilometrage Port-de-Bouc Meyrargues",Port-de-Bouc,Meyrargues,1,no_accents
+002314,"Besoin de me rendre de La Crau à Rosières-aux-Salines",La Crau,Rosières-aux-Salines,1,none
+002188,"Combien de temps pour aller de Oderen à L'Isle-Jourdain",Oderen,L'Isle-Jourdain,1,none
+002619,"Je pense aller de Teting-sur-Nied à L'Aigle",Teting-sur-Nied,L'Aigle,1,none
+005520,"Train le moins cher de Boran-sur-Oise à Thionville",Boran-sur-Oise,Thionville,1,none
+001795,"Combien de trains par jour pour Villefranche-de-Rouergue depuis Abbeville",Abbeville,Villefranche-de-Rouergue,1,none
+008371,"promenade",,,0,no_caps
+002758,"Comment puis-je aller à Charleville-Mézières depuis Châtelaillon-Plage",Châtelaillon-Plage,Charleville-Mézières,1,none
+005890,"il faut que j'arrive à habsheim depuis limoux flassian",Limoux Flassian,Habsheim,1,no_caps
+002853,"Combien coûte un billet pour Brumath depuis Kruth",Kruth,Brumath,1,none
+005316,"À quelle heure y a-t-il des trains pour Ars-sur-Moselle au départ de Felletin",Felletin,Ars-sur-Moselle,1,none
+005591,"Train le moins cher pour Nexon depuis Montrond-les-Bains",Montrond-les-Bains,Nexon,1,none
+002942,"Je veux prendre le train pour Wilwisheim depuis Thieux",Thieux,Wilwisheim,1,none
+009473,"Je pars à Évry Val de Seine",,,0,none
+007335,"je souhaite un billet de garchîzy a plougonver",Garchizy,Plougonver,1,all
+005627,"Meilleur train de Commercy a Les Eglisottes-et-Chalaures",Commercy,Les Églisottes-et-Chalaures,1,no_accents
+000452,"Existe-t-il des trains de Beauvais à Coulanges-sur-Yonne",Beauvais,Coulanges-sur-Yonne,1,none
+009402,"Je veux aller à Chenonceaux",,,0,typos
+002287,"Je souhaite aller de Murat à Bannalec",Murat,Bannalec,1,none
+009673,"Comment aller a Saverdun",,,0,no_accents
+009148,"je cherche tanus",,,0,no_caps
+003758,"Quel est le meilleur moyen d'aller de Neuvy-Pailloux à Fourmies",Neuvy-Pailloux,Fourmies,1,none
+001616,"Options de voyage pour Limoux Flassian depuis Montluçon",Montluçon,Limoux Flassian,1,none
+009286,"je veux aller a beziers",,,0,all
+006290,"comment me rendre a mertzwiller depuis gemeaux",Gemeaux,Mertzwiller,1,all
+009972,"direction morre",,,0,no_caps
+005201,"Trajet Les Cabrils Anse Halte",Les Cabrils,Anse Halte,1,none
+007894,"Y a-t-il de la place dans les trains de Saint-Astier à Bègles",Saint-Astier,Bègles,1,typos
+003836,"Trajet planifié de Caen à Bauvin",Caen,Bauvin,1,none
+008672,"je m'ennuie",,,0,all
+000447,"Trajet ferroviaire Boisleux-au-Mont Clermont de l'Oise",Boisleux-au-Mont,Clermont de l'Oise,1,none
+009584,"Je veux aller à Simiane-Collongue",,,0,none
+001150,"Partir de Auch en direction de La Rivière-Drugeon",Auch,La Rivière-Drugeon,1,none
+000070,"Comment atteindre La Pauline Hyères au départ de Hoelschloch",Hoelschloch,La Pauline Hyères,1,none
+003737,"TGV de Altkirch à Dourdan La Forêt",Altkirch,Dourdan La Forêt,1,none
+008468,"je veux juste aller quelque part",,,0,no_caps
+003445,"Un billet de Duttlenheim pour Baillargues s'il vous plaît",Duttlenheim,Baillargues,1,none
+006943,"Y a-t-il une liaison ferroviaire entrre L'Étang-la-Ville et Bessancourt",L'Étang-la-Ville,Bessancourt,1,typos
+002573,"Renseignements train Chapeauroux Saint-Julien-du-Sault",Chapeauroux,Saint-Julien-du-Sault,1,none
+004232,"Je veux aller à Carhaix-Plouguer depuis Saint-Féliu-d'Avall",Saint-Féliu-d'Avall,Carhaix-Plouguer,1,none
+001867,"Train partant de Rabastens pour Montchanin",Rabastens,Montchanin,1,none
+003364,"Je recherche un train pour Menton depuis Clichy",Clichy,Menton,1,none
+007727,"partir de mundolsheim en direction de nanteuil-le-haidouin",Mundolsheim,Nanteuil-le-Haudouin,1,all
+000255,"Quel train prendre de Amilly Ouerray à Savy-Berlette",Amilly Ouerray,Savy-Berlette,1,none
+002062,"À quelle heure y a-t-il des trains pour Le Havre au départ de Persan",Persan,Le Havre,1,none
+008479,"Eszai",,,0,typos
+004617,"Mon déplacement vers Ebblinghem depuis Cesson",Cesson,Ebblinghem,1,none
+005524,"Itinéraire le plus rapide de Quimperlé à Fougeray",Quimperlé,Fougeray,1,none
+009231,"direçtion marmagne",,,0,all
+003671,"Fréquence des trains de Chaumont à Vierzon Forges",Chaumont,Vierzon Forges,1,none
+009498,"direction culoz",,,0,all
+004781,"Train partant de Lussac-les-Châteaux pour Saint-Florent-sur-Cher",Lussac-les-Châteaux,Saint-Florent-sur-Cher,1,none
+001930,"Je vais à Guimiliau depuis Flaxlanden la semaine prochaine",Flaxlanden,Guimiliau,1,none
+006285,"Train de nuit de Bandol à Héricy",Bandol,Héricy,1,typos
+001567,"Je pars à Escaudœuvres rejoindre Georges au départ de Connerré",Connerré,Escaudœuvres,1,none
+004923,"Je cherche un trajet agréable de Duttlenheim à Saint-Junien",Duttlenheim,Saint-Junien,1,none
+002505,"Comment voyager de Le Buet à Chamarande",Le Buet,Chamarande,1,none
+006777,"voyage novéant-sur-moselle lauterbourg",Novéant-sur-Moselle,Lauterbourg,1,no_caps
+008501,"Escapade",,,0,typos
+007378,"Dernier départ de Monestier-de-Clermont pour Donges",Monestier-de-Clermont,Donges,1,typos
+002964,"Train en provenance de Villeneuve-Saint-Georges vers Franconville",Villeneuve-Saint-Georges,Franconville,1,none
+000271,"Comment voyager à Agonac depuis Courcelles-le-Comte",Courcelles-le-Comte,Agonac,1,none
+001149,"Prix du billet pour Le Vernet d'Ariège depuis Aubagne",Aubagne,Le Vernet d'Ariège,1,none
+005901,"Je vais travailler a Vauzelles en partant de Nexon",Nexon,Vauzelles,1,no_accents
+003206,"De Niederbronn-les-Bains jusqu'à Die",Niederbronn-les-Bains,Die,1,none
+009092,"train pôur olonne-sur-mer",,,0,all
+001954,"Meilleur train de Pernes à Brunémont",Pernes,Brunémont,1,none
+002665,"Déplacement en train de Douai à Houlgate",Douai,Houlgate,1,none
+008390,"Je veux un train",,,0,typos
+004419,"Trajet optimal de Châbons à Montlaur",Châbons,Montlaur,1,none
+008065,"je cherche un billet",,,0,all
+006286,"Possibilités pour aller de Chaülnes à Gorges",Chaulnes,Gorges,1,typos
+000869,"TGV pour Sainte-Foy-la-Grande depuis Crécy-la-Chapelle",Crécy-la-Chapelle,Sainte-Foy-la-Grande,1,none
+004660,"À quelle heure part le train de Nozières à Isles",Nozières,Isles,1,none
+007432,"depuis bécon les bruyères pour montmélian",Bécon les Bruyères,Montmélian,1,no_caps
+001579,"Connexion ferroviaire Thiers Sainte-Eulalie",Thiers,Sainte-Eulalie,1,none
+005078,"Train à destination de Les Abrets en provenance de Vierzon",Vierzon,Les Abrets,1,none
+002716,"Fréquence des trains de Souillac à Illfurth",Souillac,Illfurth,1,none
+004178,"Combien de temps faut-il pour aller à Bourgoin-Jallieu depuis Lusignan",Lusignan,Bourgoin-Jallieu,1,none
+008118,"Très bien",,,0,none
+006594,"je dois aller de meaux a marne-la-vallee chessy aujourd'hui",Meaux,Marne-la-Vallée Chessy,1,all
+003969,"Prix du billet pour Royan depuis Sedan",Sedan,Royan,1,none
+007180,"Je veux aller à Longpont voir môn ami Léa en partant de Bartenheim",Bartenheim,Longpont,1,typos
+002850,"Trajet optimal de Meudon à L'Ariane La Trinité",Meudon,L'Ariane La Trinité,1,none
+000877,"J'organise un déplacement de Niolon à Ermont",Niolon,Ermont,1,none
+006516,"Combien coûte un billèt pour Miraumont depuis Bayonne",Bayonne,Miraumont,1,typos
+005192,"Je pense aller de Ambazac à Laon",Ambazac,Laon,1,none
+005132,"Mon voyage de Boussay à Orléans",Boussay,Orléans,1,none
+002032,"Gare de départ à Roissy-en-Brie pour Corseul",Roissy-en-Brie,Corseul,1,none
+000329,"Quel train pour aller à Petit Vaux depuis Saint-Flour",Saint-Flour,Petit Vaux,1,none
+005549,"Est-ce possible d'aller de La Verpillière à Marmagne sous Creusot",La Verpillière,Marmagne sous Creusot,1,none
+008526,"Recommandez-moi une destination",,,0,no_accents
+002554,"Info trajet Évry Val de Seine Waligator Parc",Évry Val de Seine,Waligator Parc,1,none
+006381,"Je cherche un moyen d'aller de Grenoble a Orchamps",Grenoble,Orchamps,1,no_accents
+003300,"Aller à Champbenoist depuis Avallon en train",Avallon,Champbenoist,1,none
+005385,"Quelle solution pour aller de Saint-Rambert-d'Albon à Vieilleville",Saint-Rambert-d'Albon,Vieilleville,1,none
+004742,"Train Tincques Villars-les-Dombes",Tincques,Villars-les-Dombes,1,none
+007983,"comment me rendre a mazamet depuis dinan rapidement",Dinan,Mazamet,1,all
+007880,"partir de tonnay-charente en direction de villeneuve-la-comtesse",Tonnay-Charente,Villeneuve-la-Comtesse,1,all
+009383,"Je cherche La Pauline Hyères",,,0,none
+000251,"Prix du train pour Andorre – l’Hospitalet depuis Lavoûte-sur-Loire",Lavoûte-sur-Loire,Andorre – l’Hospitalet,1,none
+005617,"meilleur train pour auxonne depuis veretz",Véretz,Auxonne,1,all
+007364,"mon trqjet vers orry-la-ville depuis valleiry",Valleiry,Orry-la-Ville,1,all
+004551,"Mon déplacement vers Chasse-sur-Rhône depuis Neuvic",Neuvic,Chasse-sur-Rhône,1,none
+004412,"À quelle heure part le train pour Corseul depuis Is-sur-Tille",Is-sur-Tille,Corseul,1,none
+000930,"Possibilités pour aller de Corbehem à Longueville-sur-Scie",Corbehem,Longueville-sur-Scie,1,none
+002299,"Trajet planifié de Vern-sur-Seiche à Plénée-Jugon",Vern-sur-Seiche,Plénée-Jugon,1,none
+001830,"Se rendre de Sainte-Colombe Septveilles à Saint-Nabord en train",Sainte-Colombe Septveilles,Saint-Nabord,1,none
+005933,"Existe-t-il des traïns pour Montbizot depuis Garchizy",Garchizy,Montbizot,1,typos
+006786,"je voudrais aller de argentan à appilly",Argentan,Appilly,1,no_caps
+003738,"Je me rends à Longpont depuis Champagne-sur-Oise",Champagne-sur-Oise,Longpont,1,none
+006475,"je pars de lavaveix-les-mines pour la norville",Lavaveix-les-Mines,La Norville,1,no_caps
+009639,"direction saint-âmour",,,0,all
+005286,"Départ prévu de Pessac pour Pont-du-Château",Pessac,Pont-du-Château,1,none
+000693,"Train du matin de Die à Saint-Denis-lès-Martel",Die,Saint-Denis-lès-Martel,1,none
+006792,"a quelle heure y a-t-il des trains de sanry-sur-nied a vernon",Sanry-sur-Nied,Vernon,1,all
+006624,"je vais à veuves depuis chaingy fourneaux plage",Chaingy Fourneaux Plage,Veuves,1,no_caps
+004177,"De La Pauline Hyères pour Étainhus",La Pauline Hyères,Étainhus,1,none
+007614,"Quel train pour aller de Épinay-sur-Seine à Audun-le-Roman",Épinay-sur-Seine,Audun-le-Roman,1,typos
+008225,"pouvez-vous m'aider",,,0,all
+008652,"Recommandez-moi une destination",,,0,none
+006057,"je souhaite aller à beau marais depuis champ de courses d'enghien",Champ de Courses d'Enghien,Beau Marais,1,no_caps
+008494,"connexion",,,0,all
+002614,"Je souhaite prendre le train de Valleiry à Paray-le-Monial",Valleiry,Paray-le-Monial,1,none
+002072,"Trajet Ruffey-lès-Echirey Carmaux",Ruffey-lès-Echirey,Carmaux,1,none
+004809,"Combien de trains par jour pour Boissise-le-Roi depuis Corps-Nuds",Corps-Nuds,Boissise-le-Roi,1,none
+000958,"Existe-t-il des trains de Évry-Courcouronnes à Château-Arnoux-Saint-Auban",Évry-Courcouronnes,Château-Arnoux-Saint-Auban,1,none
+008404,"qui êtes-vous",,,0,no_caps
+002253,"Premier train pour Donchery depuis Rives",Rives,Donchery,1,none
+000319,"Service ferroviaire de Conches-en-Ouche à Ors",Conches-en-Ouche,Ors,1,none
+001842,"De La Chapelle-sur-Loire pour Marles-en-Brie",La Chapelle-sur-Loire,Marles-en-Brie,1,none
+003904,"Je pense aller de Montigny à Caffiers",Montigny,Caffiers,1,none
+004151,"J'aimerais aller de Tain-l'Hermitage à Tacoignières",Tain-l'Hermitage,Tacoignières,1,none
+002276,"Quelle est la durée du trajet de Poix-Terron à Picon Busserine",Poix-Terron,Picon Busserine,1,none
+009571,"direction saint-martin du touch",,,0,no_caps
+001317,"Est-ce possible d'aller à Donjeux depuis Veuves",Veuves,Donjeux,1,none
+006553,"prix du billet de martres-tolosane à laneuveville-devant-nancy",Martres-Tolosane,Laneuveville-devant-Nancy,1,no_caps
+005209,"Je souhaite un billet de Saillat à Belleville sur Sâone",Saillat,Belleville sur Sâone,1,none
+005270,"Je pars à Domblans depuis Pontrieux",Pontrieux,Domblans,1,none
+003740,"Je souhaite aller de Cousance à Saint-Clément",Cousance,Saint-Clément,1,none
+005036,"Train en direction de Valmondois au départ de Wihr-au-Val",Wihr-au-Val,Valmondois,1,none
+001829,"Mon voyage de Les Clairières de Verneuil à Trie-Château",Les Clairières de Verneuil,Trie-Château,1,none
+004701,"J'aimerais aller à Nérondes depuis Châtel",Châtel,Nérondes,1,none
+007955,"Comment rejoindre Morieres-les-Avignon en partant de La Ferte-Saint-Aubin",La Ferté-Saint-Aubin,Morières-lès-Avignon,1,no_accents
+004367,"Je vais à Le Quesnoy rendre visite à Victor depuis Sainte-Maure",Sainte-Maure,Le Quesnoy,1,none
+000689,"Puis-je aller à Mullerhof depuis Cercy-la-Tour",Cercy-la-Tour,Mullerhof,1,none
+004400,"Trajet ferroviaire Tacoignières Aubin-Saint-Vaast",Tacoignières,Aubin-Saint-Vaast,1,none
+004969,"Se rendre à Étain depuis Vaucelles en train",Vaucelles,Étain,1,none
+001746,"Réservation train Bohain-en-Vermandois Ebersheim",Bohain-en-Vermandois,Ebersheim,1,none
+006471,"je veux un billet de les moutiers-en-retz pour lavaufranche",Les Moutiers-en-Retz,Lavaufranche,1,all
+001056,"Train le plus rapide de Couilly à Saint-Laurent-du-Var",Couilly,Saint-Laurent-du-Var,1,none
+000627,"Comment me rendre à Poligny depuis Paimpol",Paimpol,Poligny,1,none
+005377,"Je pars de Martigues pour Besançon Franche-Comté",Martigues,Besançon Franche-Comté,1,none
+003807,"Se rendre de Septèmes-les-Vallons à Port-Brillet en train",Septèmes-les-Vallons,Port-Brillet,1,none
+003936,"Changement de train de Aixe-sur-Vienne à Puteaux",Aixe-sur-Vienne,Puteaux,1,none
+009277,"billet pour bourgneuf-én-retz",,,0,all
+001784,"Trajet optimal de Saint-Victor à Villers-Saint-Sépulcre",Saint-Victor,Villers-Saint-Sépulcre,1,none
+000521,"Prix du billet pour Loison-sous-Lens depuis Gevrey-Chambertin",Gevrey-Chambertin,Loison-sous-Lens,1,none
+007085,"train le plus rapide de saint-aignan à versailles château rive gauche",Saint-Aignan,Versailles Château Rive Gauche,1,no_caps
+003040,"Existe-t-il des trains de Le Perray-en-Yvelines à Estressin",Le Perray-en-Yvelines,Estressin,1,none
+007519,"Combien de temps pour aller de Nogemt-l'Artaud à Parempuyre",Nogent-l'Artaud,Parempuyre,1,typos
+009777,"Direction Yvetot",,,0,no_accents
+006026,"je vais de clamart à prades la semaine prochaine",Clamart,Prades,1,no_caps
+003901,"Y a-t-il des trains de Laissey à Goussainville",Laissey,Goussainville,1,none
+003470,"Comment aller de Faulquemont à Montfort-l'Amaury",Faulquemont,Montfort-l'Amaury,1,none
+004024,"J'aimerais un billet pour Fontenay-le-Fleury depuis Aubazines",Aubazines,Fontenay-le-Fleury,1,none
+003719,"Je pars de Aubigny-en-Artois à Valleroy ce soir",Aubigny-en-Artois,Valleroy,1,none
+006744,"je cherche un billet de amifontaine a conflams",Amifontaine,Conflans,1,all
+006955,"Je vais a Courcelles-sur-Nied depuis Dives-sur-Mer",Dives-sur-Mer,Courcelles-sur-Nied,1,no_accents
+007424,"pour alier a walbach je pars de sermaise",Sermaise,Walbach,1,all
+008772,"Balade",,,0,none
+005860,"Réserver un billet pour Basse-Ham depuis Assier",Assier,Basse-Ham,1,typos
+004070,"De Saint-Julien-du-Sault jusqu'à Plounérin",Saint-Julien-du-Sault,Plounérin,1,none
+004541,"Quelle est la durée du trajet de Torfou-Sèvremoine à Les Trillers",Torfou-Sèvremoine,Les Trillers,1,none
+008627,"comment va le monde",,,0,no_caps
+007709,"Quel est le meilleur moyen d'aller de Rothau a Moulis",Rothau,Moulis,1,no_accents
+004582,"Train le moins cher de Groisy à Conlie",Groisy,Conlie,1,none
+006214,"Existe-t-il des trains pour Magenta depuis Nieul",Nieul,Magenta,1,no_accents
+008241,"tres bïen",,,0,all
+008979,"quelle est la capitale de la france",,,0,all
+006261,"Quel train prendre de Cambrai a Bressuire",Cambrai,Bressuire,1,no_accents
+006560,"quelle solution pour aller de la rochelle a montigny-en-ostrevent",La Rochelle,Montigny-en-Ostrevent,1,all
+004283,"Horaires des trains de Clermont La Pardieu à Laigneville",Clermont La Pardieu,Laigneville,1,none
+005823,"Déplacement en train de Luzy à Beaurainville",Luzy,Beaurainville,1,typos
+000629,"Combien coûte un billet pour Nogent-l'Artaud depuis Chenevières",Chenevières,Nogent-l'Artaud,1,none
+006399,"info trajët gravelines luttenbach-pres-munster",Gravelines,Luttenbach-près-Munster,1,all
+006512,"a quelle heûre part le train pour creteil pompadour depuis crepy",Crépy,Créteil Pompadour,1,all
+003095,"Je pars de Joinville pour Chambly",Joinville,Chambly,1,none
+004007,"Possibilités pour aller de Le Monastier-Pin-Moriès à Montigny-en-Ostrevent",Le Monastier-Pin-Moriès,Montigny-en-Ostrevent,1,none
+009459,"Je veux aller a Les Ardoines",,,0,no_accents
+005382,"Train le moins cher pour Écommoy depuis Eu",Eu,Écommoy,1,none
+001069,"Je pense me rendre à Saint-Denis-de-Pile depuis La Fère",La Fère,Saint-Denis-de-Pile,1,none
+008809,"C'est bien",,,0,none
+005673,"Je voudrais un billet pour Buzy en Bearn depuis Boigneville",Boigneville,Buzy en Béarn,1,no_accents
+008156,"parlez-moi",,,0,no_caps
+007051,"dës trains circulent-ils entre villers-saint-sepulcre et nimes",Villers-Saint-Sépulcre,Nîmes,1,all
+006186,"je dois aller de villiers-sur-marne à willer-sur-thur aujourd'hui",Villiers-sur-Marne,Willer-sur-Thur,1,no_caps
+009674,"Comment aller à Tergnier",,,0,typos
+005855,"je pars en vacances a conde-sur-huisne depuis saint-mars-la-briere",Saint-Mars-la-Brière,Condé-sur-Huisne,1,all
+003802,"Comment puis-je aller de Urmatt à Mertzwiller",Urmatt,Mertzwiller,1,none
+002096,"Trajet optimal de Laroque-Timbaut à Sarreguemines",Laroque-Timbaut,Sarreguemines,1,none
+002405,"Besoin d'aller à Laifour depuis Baule",Baule,Laifour,1,none
+007740,"Mon trajet de Ascq à Brionne",Ascq,Brionne,1,typos
+000776,"De Villeneuve-lès-Maguelone vers Villiers-le-Bel",Villeneuve-lès-Maguelone,Villiers-le-Bel,1,none
+002182,"Est-ce possible d'aller à L'Hermitage depuis Besançon Mouillère",Besançon Mouillère,L'Hermitage,1,none
+004972,"Avec Julie et Albert, je veux aller de Mulhouse Dornach à Mourmelon-le-Petit",Mulhouse Dornach,Mourmelon-le-Petit,1,none
+007459,"Départ de La Frayère arrivée à Gemeaux",La Frayère,Gemeaux,1,typos
+005472,"Depuis Hangest-sur-Somme jusqu'à Mertzwiller",Hangest-sur-Somme,Mertzwiller,1,none
+006003,"je cherche un trajet agréable de triel-sur-seine à chambourg-sur-indre",Triel-sur-Seine,Chambourg-sur-Indre,1,no_caps
+009540,"billet ppur bretteville",,,0,all
+003841,"Combien de temps faut-il pour aller de Bayonne à Vimy",Bayonne,Vimy,1,none
+001999,"Je veux prendre le train pour Flers depuis Laigné",Laigné,Flers,1,none
+003265,"Réserver un train pour Nanterre La Folie depuis Moissac",Moissac,Nanterre La Folie,1,none
+001811,"Comment me rendre à Pont de Bois depuis Boussay rapidement",Boussay,Pont de Bois,1,none
+004789,"Je cherche un billet de Montluçon Rimard à Langeais",Montluçon Rimard,Langeais,1,none
+000197,"Horaires des trains de Pont Cardinet à Chedde",Pont Cardinet,Chedde,1,none
+001076,"Arriver à Agonac au départ de Rungis La Fraternelle",Rungis La Fraternelle,Agonac,1,none
+000032,"Des trains circulent-ils entre Villeperdue et Picquigny",Villeperdue,Picquigny,1,none
+008459,"connexion",,,0,all
+004821,"Trajet en train de Lyon à Breitenbach",Lyon,Breitenbach,1,none
+000341,"Je dois aller à Les Eyzies-de-Tayac-Sireuil depuis Barjac",Barjac,Les Eyzies-de-Tayac-Sireuil,1,none
+000738,"Réserver un billet de Andorre – l’Hospitalet à Limay",Andorre – l’Hospitalet,Limay,1,none
+001087,"Billet train Le Lioran Les Noues",Le Lioran,Les Noues,1,none
+005919,"Quelle gare a Villefranche-du-Perigord pour aller a Isse",Villefranche-du-Périgord,Issé,1,no_accents
+006740,"je dois ailer de kurtzenhouse a saone aujourd'hui",Kurtzenhouse,Saône,1,all
+000711,"Je planifie un voyage à Longuyon depuis Montbrison",Montbrison,Longuyon,1,none
+001712,"Je souhaite prendre le train de Yffiniac à Jonzac",Yffiniac,Jonzac,1,none
+002126,"Je pars à Bourg-en-Bresse rejoindre Thomas au départ de Saint-Aubin",Saint-Aubin,Bourg-en-Bresse,1,none
+005005,"Pour aller à Le Thor je pars de Saint-Ouen-l'Aumône",Saint-Ouen-l'Aumône,Le Thor,1,none
+005027,"Distance Morlaix Saint-Mars-la-Brière en train",Morlaix,Saint-Mars-la-Brière,1,none
+003358,"Avec mes amis Camille et Lourdes, je voudrais aller de Basse-Ham à Diemeringen",Basse-Ham,Diemeringen,1,none
+009836,"Direction Conches-en-Ouche",,,0,none
+004192,"Je voudrais aller de Noisy-le-Sec à Blanzy",Noisy-le-Sec,Blanzy,1,none
+008120,"recommandez-moi ume destination",,,0,all
+005102,"Comment voyager à Massy Europe depuis Donzère",Donzère,Massy Europe,1,none
+003076,"Comment me rendre à Plougonver depuis Pierrelaye rapidement",Pierrelaye,Plougonver,1,none
+004590,"Comment partir de La Frayère à Saint-Rambert-en-Bugey",La Frayère,Saint-Rambert-en-Bugey,1,none
+000338,"Arriver à Noisy-le-Roi au départ de Bruyères",Bruyères,Noisy-le-Roi,1,none
+002104,"Quelle solution pour aller à Le Tréport depuis Vendeuvre-sur-Barse",Vendeuvre-sur-Barse,Le Tréport,1,none
+003435,"Avec mes collègues Georges et Victor, je pars de Nerpuy pour Anvin",Nerpuy,Anvin,1,none
+000177,"Train Pointe de Grave Épinay-sur-Seine T11",Pointe de Grave,Épinay-sur-Seine T11,1,none
+007836,"Je planifie un voyage de Belloy a Kerhuon",Belloy,Kerhuon,1,no_accents
+004613,"Comment atteindre Villiers au départ de La Tour-de-Salvagny",La Tour-de-Salvagny,Villiers,1,none
+001053,"Trajet ferroviaire Brax Villeneuve-Saint-Georges",Brax,Villeneuve-Saint-Georges,1,none
+003011,"Meilleur train de Paris à Hendaye",Paris,Hendaye,1,none
+003139,"Je recherche un train de Le Fauga à Hesdigneul-lès-Boulogne",Le Fauga,Hesdigneul-lès-Boulogne,1,none
+007301,"Quelle est la meilleure facon d'aller de La Ferte-Alais a Epone",La Ferté-Alais,Épône,1,no_accents
+007711,"depuis namcy vers mareil-marly",Nancy,Mareil-Marly,1,all
+006957,"prix du billet de dardilly le jubin à is-sur-tille",Dardilly Le Jubin,Is-sur-Tille,1,no_caps
+001027,"J'organise un déplacement à Villeneuve-lès-Maguelone depuis Chouzy-sur-Cisse",Chouzy-sur-Cisse,Villeneuve-lès-Maguelone,1,none
+006925,"Pour voyager a Garchizy je pars de Porchefontaine",Porchefontaine,Garchizy,1,no_accents
+009671,"Train poir Decize",,,0,typos
+002208,"TGV pour Caudry depuis Mont de Terre",Mont de Terre,Caudry,1,none
+000747,"Comment puis-je aller de Lavaveix-les-Mines à Simandre-sur-Suran",Lavaveix-les-Mines,Simandre-sur-Suran,1,none
+007336,"itineraire le plus rapide poir bergerac depuis thezy-glimont",Thézy-Glimont,Bergerac,1,all
+001430,"Train Châtelaudren Moulin Galant",Châtelaudren,Moulin Galant,1,none
+000389,"Disponibilité des trains pour Callac depuis Voves",Voves,Callac,1,none
+004143,"Trajet Montpaon Saint-Symphorien-de-Marmagne",Montpaon,Saint-Symphorien-de-Marmagne,1,none
+001242,"Je dois me rendre de Compiègne à Salles-Courbatiès demain",Compiègne,Salles-Courbatiès,1,none
+004990,"Mon voyage vers Marseille depuis Val-de-Reuil",Val-de-Reuil,Marseille,1,none
+009566,"Train pour Montroc le Planet",,,0,no_accents
+008206,"Conseillêz-moi",,,0,typos
+001110,"Avec Paul et Paris, je veux aller de Fromental à Châteaulin",Fromental,Châteaulin,1,none
+002114,"De Villennes-sur-Seine pour Mulhouse Dornach",Villennes-sur-Seine,Mulhouse Dornach,1,none
+000730,"Réserver un billet de Lagny à Ax-les-Thermes",Lagny,Ax-les-Thermes,1,none
+000614,"Plus court chemin pour Louhans depuis Épluches",Épluches,Louhans,1,none
+009268,"Je cherche Babinière",,,0,typos
+006099,"Quitter Saint-Julién pour Montlouis-sur-Loire",Saint-Julien,Montlouis-sur-Loire,1,typos
+004880,"Itinéraire le plus rapide pour Saint-Louis La Chaussée depuis Istres",Istres,Saint-Louis La Chaussée,1,none
+006841,"Je veux aller à Capdenac voir mon ami Paris en partant de Chartres",Chartres,Capdenac,1,typos
+003989,"À quelle heure y a-t-il des trains pour Auvers-sur-Oise au départ de Frontignan",Frontignan,Auvers-sur-Oise,1,none
+000307,"Je me rends de Saint-Quentin à Morannes",Saint-Quentin,Morannes,1,none
+001566,"Comment partir à Villepreux depuis Saint-Amour",Saint-Amour,Villepreux,1,none
+003849,"Train le plus rapide de Louhans à Villars-les-Dombes",Louhans,Villars-les-Dombes,1,none
+009646,"Je cherche Lavoute-sur-Loire",,,0,no_accents
+000432,"Je prévois d'aller de Chevaigné à Saint-Sulpice",Chevaigné,Saint-Sulpice,1,none
+004251,"Possibilités pour aller à Meulan depuis Irigny Yvours",Irigny Yvours,Meulan,1,none
+008684,"Contrôle",,,0,typos
+007078,"je souhaite aller de vienne a meaux",Vienne,Meaux,1,all
+000883,"Combien de temps pour aller de Brélidy à Aimargues",Brélidy,Aimargues,1,none
+003945,"Déplacement en train pour Nurieux-Volognat depuis Urmatt",Urmatt,Nurieux-Volognat,1,none
+002654,"Je cherche un train pour Massérac depuis Montbazon",Montbazon,Massérac,1,none
+006599,"de orchies vers la douzillère",Orchies,La Douzillère,1,no_caps
+008256,"quelle ville viziter",,,0,all
+000265,"Fréquence des trains de Ollioules à Langres",Ollioules,Langres,1,none
+001723,"Besoin d'aller à Pontorson depuis Les Houches",Les Houches,Pontorson,1,none
+003910,"Train en provenance de Laval-de-Cère vers Le Bugue",Laval-de-Cère,Le Bugue,1,none
+003373,"À quelle heure part le train pour Bournezeau depuis Vierzy",Vierzy,Bournezeau,1,none
+005011,"J'aimerais aller de Metz à Aiguebelle",Metz,Aiguebelle,1,none
+001437,"Train du matin de Sin-le-Noble à Sathonay",Sin-le-Noble,Sathonay,1,none
+001153,"Je dois aller à Iwuy depuis Cannes aujourd'hui",Cannes,Iwuy,1,none
+003563,"Je compte aller à Belfort - Montbéliard depuis Martigné-Ferchaud",Martigné-Ferchaud,Belfort - Montbéliard,1,none
+008160,"C'est bien",,,0,none
+004001,"Je veux prendre le train de Beaulieu-sur-Mer à Thun le Paradis",Beaulieu-sur-Mer,Thun le Paradis,1,none
+006933,"quel train préndre pour albi madeleine depuis sermizelles",Sermizelles,Albi Madeleine,1,all
+005197,"J'organise un déplacement à Courcelles-sur-Nied depuis Saint-Savinien",Saint-Savinien,Courcelles-sur-Nied,1,none
+007230,"des trains circulent-ils entre maubeuge et pont de dore",Maubeuge,Pont de Dore,1,no_caps
+002642,"Déplacement en train pour Pons depuis Créteil Pompadour",Créteil Pompadour,Pons,1,none
+001157,"Combien coûte un billet de Hesdigneul-lès-Boulogne à Sérézin-du-Rhône",Hesdigneul-lès-Boulogne,Sérézin-du-Rhône,1,none
+001967,"Quelle est la durée du trajet pour Fromental depuis Chinon",Chinon,Fromental,1,none
+002278,"Partir de Landrecies en direction de Tonneins",Landrecies,Tonneins,1,none
+005246,"Quelle solution pour aller de Caudry à Futuroscope",Caudry,Futuroscope,1,none
+007261,"horaires des trains pour mërenvielle depuis pavilly",Pavilly,Mérenvielle,1,all
+008532,"la gare est grande",,,0,all
+005789,"Prîx du train pour Château-Gaillard depuis Les Versannes",Les Versannes,Château-Gaillard,1,typos
+003770,"Train le moins cher pour Sannois depuis Poix-Terron",Poix-Terron,Sannois,1,none
+001035,"Quel est le meilleur moyen d'aller de Lumes à Neuvy-Pailloux",Lumes,Neuvy-Pailloux,1,none
+009847,"Comment ailer à Latour-de-Carol",,,0,typos
+001314,"Je cherche comment aller à Sarrance depuis Morez",Morez,Sarrance,1,none
+009186,"billet pour gannat",,,0,no_caps
+001836,"TER de Aixe-sur-Vienne à Latour-de-Carol",Aixe-sur-Vienne,Latour-de-Carol,1,none
+003547,"Est-ce possible d'aller à Vosves depuis Châtellerault",Châtellerault,Vosves,1,none
+002827,"Correspondance de Salbris à Parsac",Salbris,Parsac,1,none
+003256,"Comment voyager de Villers-Bretonneux à Longpré-les-Corps-Saints",Villers-Bretonneux,Longpré-les-Corps-Saints,1,none
+000648,"Disponibilité des trains pour Podensac depuis Pruniers-en-Sologne",Pruniers-en-Sologne,Podensac,1,none
+007637,"J'envisage d'aller a Chaingy Fourneaux Plage depuis Aiguillon",Aiguillon,Chaingy Fourneaux Plage,1,no_accents
+008231,"combien font deux plus deux",,,0,no_caps
+007977,"trajet optimal pour libourne depuis villiers montbarbin",Villiers Montbarbin,Libourne,1,no_caps
+006879,"TGV de Molsheim a Bonnieres-sur-Seine",Molsheim,Bonnières-sur-Seine,1,no_accents
+002201,"Besoin de me rendre à Le Bosquet depuis Leval",Leval,Le Bosquet,1,none
+004274,"Je pars de Crouy vers Saint-Chamas",Crouy,Saint-Chamas,1,none
+003888,"Premier train de Connerré à Saint-Cyr-l'École",Connerré,Saint-Cyr-l'École,1,none
+002305,"J'aimerais un billet pour Marbache depuis Saint-André-de-Corcy",Saint-André-de-Corcy,Marbache,1,none
+002333,"Est-ce possible d'aller de Périgueux à Taconnaz",Périgueux,Taconnaz,1,none
+008862,"Comment fonctionnez-vous",,,0,no_accents
+009465,"Je cherche Saint-Brice-sur-Vienne",,,0,none
+008049,"où que ce soit",,,0,no_caps
+001064,"De Ambronay pour Cubzac-les-Ponts",Ambronay,Cubzac-les-Ponts,1,none
+008586,"tezt",,,0,all
+009657,"Comment aller à Culmont",,,0,none
+005492,"Comment partir de Haubourdin à Bueil",Haubourdin,Bueil,1,none
+000161,"Meilleur train pour Servoz depuis Nevers Le Banlay",Nevers Le Banlay,Servoz,1,none
+005825,"combien de temps faut-il pour aller de vergeze a puybrun",Vergèze,Puybrun,1,all
+006585,"je pars de saint-marcel en dombes à rully ce soir",Saint-Marcel en Dombes,Rully,1,no_caps
+003759,"Besoin de me rendre de Matzenheim à Vic-sur-Cère",Matzenheim,Vic-sur-Cère,1,none
+007027,"Trajet express de Dinan a Laroque-Timbaut",Dinan,Laroque-Timbaut,1,no_accents
+009343,"comment allrr a limoux flassian",,,0,all
+001758,"Puis-je aller à Colombes depuis Boussens",Boussens,Colombes,1,none
+005614,"Je recherche un train pour La Seyne depuis Boran-sur-Oise",Boran-sur-Oise,La Seyne,1,no_accents
+005057,"Je dois aller de Gennevilliers à Le Coudray-Montceaux aujourd'hui",Gennevilliers,Le Coudray-Montceaux,1,none
+008158,"Emmenez-moi loin d'ici",,,0,none
+009244,"billet pour massiac",,,0,all
+000425,"Arriver à Lisieux au départ de Mourmelon-le-Petit",Mourmelon-le-Petit,Lisieux,1,none
+001631,"Peut-on prendre le train de Lure à Étang-sur-Arroux",Lure,Étang-sur-Arroux,1,none
+001798,"Aller de Les Abrets à Bidarray Pont Noblia en train",Les Abrets,Bidarray Pont Noblia,1,none
+005807,"Départ prévu de Château-Arnoux-Saint-Auban pôur Bergerac",Château-Arnoux-Saint-Auban,Bergerac,1,typos
+003411,"Besoin de me rendre à Cernay (Haut-Rhin) depuis Foug",Foug,Cernay (Haut-Rhin),1,none
+006775,"mon trajet vers cercy-la-tour depuis sainte-lizaigne",Sainte-Lizaigne,Cercy-la-Tour,1,no_caps
+001578,"Voyage en train pour Saint-Astier depuis Dreux",Dreux,Saint-Astier,1,none
+009664,"Je pars à Peyrilhac",,,0,typos
+005752,"je souhaite aller à les boullereaux champigny depuis brest",Brest,Les Boullereaux Champigny,1,no_caps
+001103,"Existe-t-il des trains de Seurre à Bédarieux",Seurre,Bédarieux,1,none
+009711,"Je cherche Issoire",,,0,typos
+000567,"Je veux un billet de Vigeois pour Mitry",Vigeois,Mitry,1,none
+003096,"De Les Mureaux vers Étival-Clairefontaine",Les Mureaux,Étival-Clairefontaine,1,none
+003214,"Combien de temps faut-il pour aller de Villabé à Damiatte",Villabé,Damiatte,1,none
+001652,"De Bully jusqu'à Montigny",Bully,Montigny,1,none
+005516,"Besoin d'un train pour Sens depuis Tourcoing",Tourcoing,Sens,1,none
+005453,"Je dois être à Igny en venant de Grandvillars",Grandvillars,Igny,1,none
+006075,"Y a-t-il des trains pour Val de Fontenay depuis Maromme",Maromme,Val de Fontenay,1,no_accents
+002669,"Je pars de Changis à Lapeyrouse ce soir",Changis,Lapeyrouse,1,none
+002807,"Je cherche un trajet agréable de Villabé à Nangis",Villabé,Nangis,1,none
+004554,"Disponibilité des trains de Walbach à Lison",Walbach,Lison,1,none
+005882,"Je veux aller à Pârent voir mon ami Florence en partant de Hesdigneul-lès-Boulogne",Hesdigneul-lès-Boulogne,Parent,1,typos
+004579,"Tarif train Prunay Mervans",Prunay,Mervans,1,none
+009388,"Je pars à Nancy",,,0,none
+001196,"Je veux aller à La Basse Indre depuis Le Verdon-sur-Mer",Le Verdon-sur-Mer,La Basse Indre,1,none
+005873,"Plus court chemin de Dieulouard à Fretin",Dieulouard,Fretin,1,typos
+009658,"Billet pour Régny",,,0,none
+000189,"Premier train de Mulhouse Dornach à Beynost",Mulhouse Dornach,Beynost,1,none
+003895,"Train SNCF de Ailly-sur-Somme à Nice",Ailly-sur-Somme,Nice,1,none
+001159,"Je dois aller à Sanry-sur-Nied depuis Lunas",Lunas,Sanry-sur-Nied,1,none
+002053,"Je cherche comment me rendre de Saint-Marcel en Dombes à Onville",Saint-Marcel en Dombes,Onville,1,none
+006793,"depuis franois vers petit jouy",Franois,Petit Jouy,1,all
+006819,"Train en provenance de Sanry-sur-Nied vers Vernaison",Sanry-sur-Nied,Vernaison,1,no_accents
+008267,"au revoir",,,0,no_caps
+006192,"je vais de saint-cyprien à mionnay",Saint-Cyprien,Mionnay,1,no_caps
+007473,"Train le moins cher de Thaon a Cenon",Thaon,Cenon,1,no_accents
+005678,"Premier depart de Chaville pour Deluz",Chaville,Deluz,1,no_accents
+003242,"Train en direction de Saint-Chamond au départ de Cloyes-sur-le-Loir",Cloyes-sur-le-Loir,Saint-Chamond,1,none
+006546,"je veux prendre le train pour plouigneau depuis invalides",Invalides,Plouigneau,1,all
+004630,"Je dois me rendre à Ytrac depuis Troyes demain",Troyes,Ytrac,1,none
+004875,"Peut-on prendre le train de Verneuil-l'Étang à Schwindratzheim",Verneuil-l'Étang,Schwindratzheim,1,none
+000101,"Je compte partir de Waligator Parc pour Soissons",Waligator Parc,Soissons,1,none
+009005,"Comment aller à Vaumoise",,,0,none
+007856,"Y a-t-il des trains de Cambrai à Baziège",Cambrai,Baziège,1,typos
+008121,"Qui est le président",,,0,none
+000055,"Un billet pour Salses-le-Château depuis Hyères s'il vous plaît",Hyères,Salses-le-Château,1,none
+007689,"gare de depart a pont de l'alma pour busseau sur creuse",Pont de l'Alma,Busseau sur Creuse,1,all
+008557,"Pas cher",,,0,none
+005672,"Je souhaite un billet de Mérenvielle à Bully",Mérenvielle,Bully,1,typos
+000935,"Train le moins cher de Saint-Clair à Prissé-la-Charrière",Saint-Clair,Prissé-la-Charrière,1,none
+007661,"je vais de walheim a carignan la semaine prochaune",Walheim,Carignan,1,all
+005120,"Pour aller à Schweighouse-sur-Moder je pars de Saint-Martin-d'Oney",Saint-Martin-d'Oney,Schweighouse-sur-Moder,1,none
+004087,"Prix du billet pour La Madeleine depuis L'Herbergement",L'Herbergement,La Madeleine,1,none
+005223,"Arriver à Baisieux en partant de Port-Vendres",Port-Vendres,Baisieux,1,none
+003133,"Train Les Échets Domont",Les Échets,Domont,1,none
+001326,"Je planifie un voyage de Andorre – l’Hospitalet à Les Bossons",Andorre – l’Hospitalet,Les Bossons,1,none
+003066,"Voyage Saint-Laurent-du-Var Mussidan",Saint-Laurent-du-Var,Mussidan,1,none
+009590,"Je veux aller à Bèlloy",,,0,typos
+001322,"Voyage Vaas Nointel",Vaas,Nointel,1,none
+001160,"Depuis Sainte-Colombe Septveilles pour Esvres sur Indre",Sainte-Colombe Septveilles,Esvres sur Indre,1,none
+003855,"Réserver un billet de Les Échets à Perrignier",Les Échets,Perrignier,1,none
+006017,"Train Tenay Labergement-Sainte-Marie",Tenay,Labergement-Sainte-Marie,1,no_accents
+001296,"Je veux voyager confortablement de Landébia à L'Isle-sur-la-Sorgue",Landébia,L'Isle-sur-la-Sorgue,1,none
+003785,"Itinéraire Montpellier Sud de France Avranches",Montpellier Sud de France,Avranches,1,none
+007482,"Avec Georges et Lucas, je veux aller de Épernay à Mâcon Loché",Épernay,Mâcon Loché,1,typos
+005772,"Reserver un train de Biot a Besle",Biot,Beslé,1,no_accents
+003806,"Préparer mon départ de Éragny pour Chaponval",Éragny,Chaponval,1,none
+002960,"De Maroeuil en allant vers Albias",Maroeuil,Albias,1,none
+004493,"Comment puis-je aller de Saint-Mars-la-Brière à Monistrol-d'Allier",Saint-Mars-la-Brière,Monistrol-d'Allier,1,none
+008451,"voyage",,,0,all
+007834,"gare de départ à aubie pour magnac",Aubie,Magnac,1,no_caps
+009776,"Billlet pour Châteaubriant",,,0,typos
+006988,"J'aimerais aller de Saint-Martin-le-Beau à Prissé-la-Charrière",Saint-Martin-le-Beau,Prissé-la-Charrière,1,typos
+008742,"comment fonctionnez-vous",,,0,no_caps
+002727,"Premier train pour Revin depuis Champ de Mars Tour Eiffel",Champ de Mars Tour Eiffel,Revin,1,none
+003141,"Quelle est la meilleure façon d'aller à Châtel-Censoir depuis Besançon Franche-Comté",Besançon Franche-Comté,Châtel-Censoir,1,none
+006248,"Je voyage à Bar-sur-Aube depuis Les Églisottes-et-Chalqures",Les Églisottes-et-Chalaures,Bar-sur-Aube,1,typos
+008503,"qii etes-vous",,,0,all
+008377,"npn merci",,,0,all
+002774,"Quelle gare à Montoir-de-Bretagne en venant de Mâcon Loché",Mâcon Loché,Montoir-de-Bretagne,1,none
+001695,"Trajet en train pour Arenc Euroméditerranée depuis Longueil-Sainte-Marie",Longueil-Sainte-Marie,Arenc Euroméditerranée,1,none
+003597,"Je veux un billet de Sainte-Foy-la-Grande pour Provins",Sainte-Foy-la-Grande,Provins,1,none
+003036,"Comment rejoindre Montfort-l'Amaury en partant de Conflans",Conflans,Montfort-l'Amaury,1,none
+005228,"Depuis Remiremont jusqu'à Ars-sur-Moselle",Remiremont,Ars-sur-Moselle,1,none
+003833,"Je dois aller de Monteux à Ronchin aujourd'hui",Monteux,Ronchin,1,none
+009291,"direction dambach-la-ville",,,0,no_caps
+007953,"Train SNCF de La Ricamarie a Vorey",La Ricamarie,Vorey,1,no_accents
+008656,"intelligence artificielle",,,0,no_caps
+003398,"Combien de temps pour aller de Aimargues à Luant",Aimargues,Luant,1,none
+007158,"Quel est le meilleur moyen d'aller de Kurtzenhouse a Avranches",Kurtzenhouse,Avranches,1,no_accents
+001061,"Combien de trains par jour pour Triel-sur-Seine depuis Uchaud",Uchaud,Triel-sur-Seine,1,none
+004741,"Disponibilité des trains pour Nîmes Pont du Gard depuis Saint-Laurent-en-Grandvaux",Saint-Laurent-en-Grandvaux,Nîmes Pont du Gard,1,none
+005675,"Premier départ de Montréjeau pour Saint-Martin du Touch",Montréjeau,Saint-Martin du Touch,1,typos
+009438,"je veux allèr a chalonnes-sur-loire",,,0,all
+002996,"Un billet de Valdahon Camp Militaire à Steenbecque s'il vous plaît",Valdahon Camp Militaire,Steenbecque,1,none
+004531,"Je voudrais aller à Vougeot depuis Thun le Paradis",Thun le Paradis,Vougeot,1,none
+005647,"je cherche comment aller de romans à saint-julien",Romans,Saint-Julien,1,no_caps
+002254,"Je dois aller à Ballan-Miré depuis Étigny aujourd'hui",Étigny,Ballan-Miré,1,none
+007569,"depart prevu de betton pour homecourt",Betton,Homécourt,1,all
+009957,"Je cherche Grigny le Sablon",,,0,typos
+008842,"Merci beaucoup",,,0,no_accents
+008079,"Rien à faire",,,0,none
+000306,"Aller de Cousance à Le Lioran en train",Cousance,Le Lioran,1,none
+001197,"Quel train prendre pour Loivre depuis Bornel",Bornel,Loivre,1,none
+006069,"trajet optimal pour gargan depuis eichhoffen",Eichhoffen,Gargan,1,all
+009853,"direction ezcalquens",,,0,all
+003583,"Partir de Montataire en direction de Elne",Montataire,Elne,1,none
+003951,"Quel train pour aller à Renescure depuis Strazeele",Strazeele,Renescure,1,none
+000336,"Je voyage à Bohain-en-Vermandois depuis Valergues",Valergues,Bohain-en-Vermandois,1,none
+008456,"Très bien",,,0,none
+009422,"je veux aller à éguzon-chantôme",,,0,no_caps
+002925,"Comment puis-je aller de Le Luc à Biarritz",Le Luc,Biarritz,1,none
+005539,"Train de nuit de Bagnols à Port-la-Nouvelle",Bagnols,Port-la-Nouvelle,1,none
+007354,"Quel train pour aller à Livron-sûr-Drôme depuis Les Quatre-Routes-du-Lot",Les Quatre-Routes-du-Lot,Livron-sur-Drôme,1,typos
+000651,"Je cherche comment me rendre à Chevrières depuis Monthermé",Monthermé,Chevrières,1,none
+001230,"Des trains circulent-ils entre Avenue Henri Martin et Ronchin",Avenue Henri Martin,Ronchin,1,none
+002197,"Train de nuit de Nouan-le-Fuzelier à Montreuil-Bellay",Nouan-le-Fuzelier,Montreuil-Bellay,1,none
+008706,"Blabla",,,0,no_accents
+008180,"blabla",,,0,no_caps
+000849,"Mon voyage de Drap à Caudéran Mérignac",Drap,Caudéran Mérignac,1,none
+004955,"Un billet de Le Bosquet pour Millas s'il vous plaît",Le Bosquet,Millas,1,none
+007697,"Combien coute un billet pour Servas depuis Briouze",Briouze,Servas,1,no_accents
+006474,"Itineraire Avrechy Irigny Yvours",Avrechy,Irigny Yvours,1,no_accents
+006990,"prrix du train de lutzelbourg a becon les bruyeres",Lutzelbourg,Bécon les Bruyères,1,all
+008086,"Gare",,,0,none
+003243,"Alternatives pour aller de Aumont-Aubrac à Cheilly-lès-Maranges",Aumont-Aubrac,Cheilly-lès-Maranges,1,none
+002206,"Combien coûte un billet de Saint-Romain-le-Puy à Babinière",Saint-Romain-le-Puy,Babinière,1,none
+009377,"Trrain pour Viry-Châtillon",,,0,typos
+000486,"Comment voyager à Vernou-la-Celle-sur-Seine depuis Donzère",Donzère,Vernou-la-Celle-sur-Seine,1,none
+006306,"Mon voyage de Callac a Vincey",Callac,Vincey,1,no_accents
+007768,"À quelle heure y a-t-il des trains de Le Bugue à Mont-sur-Meurthe",Le Bugue,Mont-sur-Meurthe,1,typos
+007344,"quelle solution pour aller de sablé-sur-sarthe à château-arnoux-saint-auban",Sablé-sur-Sarthe,Château-Arnoux-Saint-Auban,1,no_caps
+000645,"Gare de départ à Isbergues pour Monts",Isbergues,Monts,1,none
+007226,"je recherche un train de villeperdue à saint-dié-des-vosges",Villeperdue,Saint-Dié-des-Vosges,1,no_caps
+006946,"quelle est la duree du trajet pour lourches depuis gravigny balizy",Gravigny Balizy,Lourches,1,all
+003961,"Je veux aller à Machecoul voir mon ami Albert en partant de Cousance",Cousance,Machecoul,1,none
+002604,"Prix du train de Salses-le-Château à Champagne-sur-Oise",Salses-le-Château,Champagne-sur-Oise,1,none
+004148,"Fréquence des trains de Notre-Dame de Briançon à Lafarge",Notre-Dame de Briançon,Lafarge,1,none
+004046,"Aller à La Crau depuis Saint-Gaudens en train",Saint-Gaudens,La Crau,1,none
+005131,"Je cherche comment me rendre à Vanves depuis Besançon Viotte",Besançon Viotte,Vanves,1,none
+002285,"Se rendre à Noisy-le-Sec depuis Les Noues en train",Les Noues,Noisy-le-Sec,1,none
+000165,"Existe-t-il des trains de La Tour-de-Salvagny à Saint-André-lez-Lille",La Tour-de-Salvagny,Saint-André-lez-Lille,1,none
+002591,"Voyager à Viry-Châtillon depuis Saint-Armel en train",Saint-Armel,Viry-Châtillon,1,none
+003977,"Tarif train Meyrargues Mérens-les-Vals",Meyrargues,Mérens-les-Vals,1,none
+001339,"Alternatives pour aller de Delle à Charmes",Delle,Charmes,1,none
+007809,"Quelle est la meilleure option pour aller a Surdon depuis Andorre – l’Hospitalet",Andorre – l’Hospitalet,Surdon,1,no_accents
+006440,"itinerairre vivoin monnaie",Vivoin,Monnaie,1,all
+002854,"Je pars de Le Chambon-Feugerolles à Montérolier ce soir",Le Chambon-Feugerolles,Montérolier,1,none
+009979,"Billet pour L'Isle-sur-la-Sorgue",,,0,typos
+004126,"Alternatives pour aller de Boulogne-sur-Mer à Malesherbes",Boulogne-sur-Mer,Malesherbes,1,none
+009564,"je pars à vaux-sur-seine",,,0,no_caps
+002055,"Dernier départ de Baziège pour Castillon-la-Bataille",Baziège,Castillon-la-Bataille,1,none
+008588,"Je veux réserver un hôtel",,,0,none
+004108,"Je veux un billet de Laissey pour Conlie",Laissey,Conlie,1,none
+002999,"Je souhaite un billet pour La Redonne Ensuès depuis Versigny",Versigny,La Redonne Ensuès,1,none
+004749,"Comment atteindre Clichy au départ de Chessy",Chessy,Clichy,1,none
+003864,"Arriver à Rosa Parks au départ de Saint-Fargeau-Ponthierry",Saint-Fargeau-Ponthierry,Rosa Parks,1,none
+002799,"Comment accéder à Firminy depuis Simandre-sur-Suran",Simandre-sur-Suran,Firminy,1,none
+006597,"Train le plüs rapide de Valence d'Agen à Royat",Valence d'Agen,Royat,1,typos
+005887,"Train en direction de Ménil Flin au départ de Saint-Brieuc",Saint-Brieuc,Ménil Flin,1,typos
+001677,"Dernier départ de Urçay pour Longpré-les-Corps-Saints",Urçay,Longpré-les-Corps-Saints,1,none
+003568,"Aller à Amplepuis depuis Bouray en train",Bouray,Amplepuis,1,none
+008782,"Réclamation",,,0,none
+005156,"Je dois aller à Épernay depuis Quincieux aujourd'hui",Quincieux,Épernay,1,none

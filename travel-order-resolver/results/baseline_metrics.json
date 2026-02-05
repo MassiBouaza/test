@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-01-28T18:58:32.959541",
+  "total": 1500,
+  "correct_both": 957,
+  "correct_origin": 974,
+  "correct_destination": 968,
+  "accuracy_both": 63.800000000000004,
+  "accuracy_origin": 64.93333333333334,
+  "accuracy_destination": 64.53333333333333,
+  "validity_detection": {
+    "true_positives": 1105,
+    "true_negatives": 313,
+    "false_positives": 0,
+    "false_negatives": 82,
+    "precision": 100.0,
+    "recall": 93.09182813816344,
+    "f1": 96.42233856893543
+  },
+  "by_noise": {
+    "no_caps": {
+      "total": 161,
+      "correct": 85,
+      "accuracy": 52.79503105590062
+    },
+    "none": {
+      "total": 886,
+      "correct": 687,
+      "accuracy": 77.53950338600451
+    },
+    "no_accents": {
+      "total": 142,
+      "correct": 68,
+      "accuracy": 47.88732394366197
+    },
+    "all": {
+      "total": 151,
+      "correct": 54,
+      "accuracy": 35.76158940397351
+    },
+    "typos": {
+      "total": 160,
+      "correct": 63,
+      "accuracy": 39.375
+    }
+  }
+}
